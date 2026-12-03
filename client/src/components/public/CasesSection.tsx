@@ -1,101 +1,76 @@
 import { useState } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { CasesSection as CasesData } from "../../types/content";
 
 interface CasesSectionProps {
   cases: CasesData;
-  onOpenInquiry: () => void;
 }
 
-export function CasesSection({ cases, onOpenInquiry }: CasesSectionProps) {
+export function CasesSection({ cases }: CasesSectionProps) {
   const [activeIndex, setActiveIndex] = useState(0);
-  const current = cases.items[activeIndex] ?? cases.items[0];
+  const current = cases.items[activeIndex];
 
-  if (!current) {
-    return null;
-  }
-
-  const prev = () =>
-    setActiveIndex((idx) => (idx <= 0 ? cases.items.length - 1 : idx - 1));
-  const next = () =>
-    setActiveIndex((idx) => (idx >= cases.items.length - 1 ? 0 : idx + 1));
+  if (!current) return null;
 
   return (
-    <section id="clean-cases" className="section section--warm section--curved-bottom">
+    <section id="clean-cases" className="section section--warm">
       <div className="container">
-        <div className="section-header">
-          <span className="section-kicker">Реальные результаты</span>
-          <h2 className="section-title">{cases.title}</h2>
-          {cases.subtitle && <p className="section-lead">{cases.subtitle}</p>}
+        <div className="section-top">
+          <div>
+            <span className="section-eyebrow">Реальные результаты</span>
+            <h2 className="section-title">{cases.title}</h2>
+            <p className="section-lead">{cases.subtitle}</p>
+          </div>
         </div>
 
         <div className="cases-showcase">
           <div className="cases-showcase__media">
-            {current.image && <img src={current.image} alt={current.title} />}
+            <img src={current.image} alt={current.title} />
           </div>
 
-          <div className="cases-showcase__body">
-            <h3 className="cases-showcase__title">{current.title}</h3>
+          <div className="cases-showcase__content">
+            <div>
+              <h3 className="cases-showcase__title">{current.title}</h3>
 
-            <div className="cases-meta-grid">
-              <div className="cases-meta-cell">
-                <span>Место</span>
-                <strong>{current.place || "—"}</strong>
+              <div className="cases-meta">
+                {current.place && (
+                  <span className="cases-meta__chip">
+                    <strong>Объект:</strong> {current.place}
+                  </span>
+                )}
+                {current.surface && (
+                  <span className="cases-meta__chip">
+                    <strong>Поверхность:</strong> {current.surface}
+                  </span>
+                )}
+                {current.products && (
+                  <span className="cases-meta__chip">
+                    <strong>Средство:</strong> {current.products}
+                  </span>
+                )}
               </div>
-              <div className="cases-meta-cell">
-                <span>Поверхность</span>
-                <strong>{current.surface || "—"}</strong>
-              </div>
-              <div className="cases-meta-cell">
-                <span>Продукты</span>
-                <strong>{current.products || "—"}</strong>
-              </div>
+
+              <p className="cases-showcase__text">{current.text}</p>
             </div>
 
-            <p className="cases-showcase__text">{current.text}</p>
-
-            <div className="cases-controls">
-              <button
-                type="button"
-                className="btn-leaf btn-leaf--primary"
-                onClick={onOpenInquiry}
-              >
-                Оставить заявку
-              </button>
-
-              <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-                <div className="cases-dots">
-                  {cases.items.map((item, idx) => (
-                    <button
-                      key={item.id}
-                      type="button"
-                      aria-label={`Кейс ${idx + 1}`}
-                      className={`case-dot ${idx === activeIndex ? "case-dot--active" : ""}`}
-                      onClick={() => setActiveIndex(idx)}
-                    />
-                  ))}
-                </div>
-                <div className="solution-carousel-nav">
-                  <button
-                    type="button"
-                    className="circle-nav-btn"
-                    aria-label="Предыдущий кейс"
-                    onClick={prev}
-                  >
-                    <ChevronLeft size={18} />
-                  </button>
-                  <button
-                    type="button"
-                    className="circle-nav-btn"
-                    aria-label="Следующий кейс"
-                    onClick={next}
-                  >
-                    <ChevronRight size={18} />
-                  </button>
-                </div>
-              </div>
+            <div className="catalog-count">
+              Кейс <strong>{activeIndex + 1}</strong> из {cases.items.length}
             </div>
           </div>
+        </div>
+
+        <div className="cases-strip">
+          {cases.items.map((item, idx) => (
+            <button
+              key={item.id}
+              type="button"
+              className={`case-thumb-btn ${
+                idx === activeIndex ? "case-thumb-btn--active" : ""
+              }`}
+              onClick={() => setActiveIndex(idx)}
+            >
+              0{idx + 1}. {item.place || item.title.slice(0, 28)}
+            </button>
+          ))}
         </div>
       </div>
     </section>

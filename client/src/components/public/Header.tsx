@@ -4,81 +4,94 @@ import type { HeroSection } from "../../types/content";
 
 interface HeaderProps {
   hero: HeroSection;
-  onOpenInquiry: () => void;
   onOpenAdmin: () => void;
+  onOpenInquiry: () => void;
 }
 
-export function Header({ hero, onOpenInquiry, onOpenAdmin }: HeaderProps) {
+const COMPACT_NAV = [
+  { href: "#eff-advant", label: "Преимущества" },
+  { href: "#eff-custom", label: "Решения" },
+  { href: "#eff-catalog", label: "Каталог" },
+  { href: "#clean-save", label: "Дозация" },
+  { href: "#clean-cases", label: "Кейсы" },
+  { href: "#clean-mngr", label: "Контакты" },
+];
+
+export function Header({ hero, onOpenAdmin, onOpenInquiry }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const telHref = `tel:${hero.phone.replace(/[^\d+]/g, "")}`;
 
   return (
     <header className="site-header">
-      <div className="container">
-        <div className="header-top">
-          <a href="#top" className="brand-mark">
-            <span className="brand-mark__emblem">E</span>
-            <span className="brand-mark__text">
-              <span className="brand-mark__title">Effect</span>
-              <span className="brand-mark__sub">Профессиональная химия</span>
-            </span>
+      <div className="container header-bar">
+        <a href="#top" className="brand-mark">
+          <span className="brand-mark__badge">E</span>
+          <span className="brand-mark__text">
+            <span className="brand-mark__title">EFFECT</span>
+            <span className="brand-mark__sub">Профессиональная химия</span>
+          </span>
+        </a>
+
+        <nav className="header-nav" aria-label="Основная навигация">
+          {COMPACT_NAV.map((item) => (
+            <a key={item.href} href={item.href} className="header-nav__link">
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <div className="header-right">
+          <a href={telHref} className="header-phone">
+            <Phone size={15} color="#FF6900" />
+            <span>{hero.phone}</span>
           </a>
 
-          <div className="header-actions">
-            <a href={`tel:${hero.phone.replace(/[^\d+]/g, "")}`} className="header-phone">
-              <Phone size={18} />
-              <span>{hero.phone}</span>
-            </a>
+          <button
+            type="button"
+            className="btn btn--primary btn--sm"
+            onClick={onOpenInquiry}
+          >
+            Оставить заявку
+          </button>
 
-            <a href="#eff-catalog" className="btn-leaf btn-leaf--primary btn-leaf--hide-mobile">
-              Каталог
-            </a>
+          <button
+            type="button"
+            className="header-admin-btn"
+            onClick={onOpenAdmin}
+            title="Админ-панель"
+            aria-label="Открыть админ-панель"
+          >
+            <Settings size={17} />
+          </button>
 
-            <button
-              type="button"
-              onClick={onOpenInquiry}
-              className="btn-leaf btn-leaf--dark btn-leaf--hide-mobile"
-            >
-              Оставить заявку
-            </button>
-
-            <button
-              type="button"
-              onClick={onOpenAdmin}
-              className="btn-leaf btn-leaf--ghost"
-              title="Панель управления сайтом"
-            >
-              <Settings size={16} />
-              <span>Админка</span>
-            </button>
-
-            <button
-              type="button"
-              className="mobile-menu-btn"
-              onClick={() => setMenuOpen((prev) => !prev)}
-              aria-label="Открыть меню навигации"
-            >
-              {menuOpen ? <X size={20} /> : <Menu size={20} />}
-            </button>
-          </div>
+          <button
+            type="button"
+            className="mobile-menu-btn"
+            aria-label="Меню"
+            onClick={() => setMenuOpen((prev) => !prev)}
+          >
+            {menuOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
         </div>
       </div>
 
-      <div className={`header-nav-bar ${menuOpen ? "header-nav-bar--open" : ""}`}>
-        <div className="container">
-          <nav className="header-nav" aria-label="Основная навигация">
-            {hero.nav.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                className="header-nav__link"
-                onClick={() => setMenuOpen(false)}
-              >
-                {item.label}
-              </a>
-            ))}
-          </nav>
+      {menuOpen && (
+        <div className="mobile-drawer">
+          {COMPACT_NAV.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="header-nav__link"
+              onClick={() => setMenuOpen(false)}
+            >
+              {item.label}
+            </a>
+          ))}
+          <a href={telHref} className="header-nav__link">
+            {hero.phone}
+          </a>
         </div>
-      </div>
+      )}
     </header>
   );
 }

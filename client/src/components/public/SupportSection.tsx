@@ -7,30 +7,21 @@ interface SupportSectionProps {
 export function SupportSection({ support }: SupportSectionProps) {
   return (
     <section id="solutions" className="section">
-      <div className="container">
-        <div className="section-header">
-          <span className="section-kicker">Комплексное сопровождение</span>
-          <h2 className="section-title">{support.title}</h2>
-          {support.subtitle && <p className="section-lead">{support.subtitle}</p>}
+      <div className="container support-split">
+        <div className="support-photo">
+          <img src={support.image} alt={support.title} />
         </div>
 
-        <div className="support-grid">
-          <div className="support-cards">
-            {support.items.map((item) => (
-              <article key={item.id} className="support-card">
-                <div className="icon-leaf-badge">
-                  {item.icon && <img src={item.icon} alt={item.title} />}
-                </div>
-                <div>
-                  <h3 className="support-card__title">{item.title}</h3>
-                  <p className="support-card__text">{item.description}</p>
-                </div>
-              </article>
+        <div>
+          <span className="section-eyebrow">Комплексное сопровождение</span>
+          <h2 className="section-title">{support.title}</h2>
+          <div className="support-list">
+            {support.items.map((item, idx) => (
+              <div key={item.id || idx} className="support-row">
+                <div className="support-row__num">0{idx + 1}</div>
+                <p>{item.description}</p>
+              </div>
             ))}
-          </div>
-
-          <div className="curved-media-frame">
-            {support.image && <img src={support.image} alt={support.title} />}
           </div>
         </div>
       </div>

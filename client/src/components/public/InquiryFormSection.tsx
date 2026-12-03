@@ -6,13 +6,15 @@ interface InquiryFormSectionProps {
   prefillMessage: string;
 }
 
-export function InquiryFormSection({ prefillMessage }: InquiryFormSectionProps) {
+export function InquiryFormSection({
+  prefillMessage,
+}: InquiryFormSectionProps) {
   const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
-  const [message, setMessage] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState(prefillMessage);
   const [submitting, setSubmitting] = useState(false);
-  const [status, setStatus] = useState<{ kind: "ok" | "err"; text: string } | null>(null);
+  const [status, setStatus] = useState<"idle" | "ok" | "err">("idle");
 
   useEffect(() => {
     if (prefillMessage) {
@@ -22,43 +24,37 @@ export function InquiryFormSection({ prefillMessage }: InquiryFormSectionProps) 
 
   const handleSubmit = async (event: FormEvent) => {
     event.preventDefault();
-    setStatus(null);
+    if (!name.trim() || (!phone.trim() && !email.trim())) {
+      setStatus("err");
+      return;
+    }
     setSubmitting(true);
+    setStatus("idle");
     try {
-      await submitInquiry({
-        name,
-        email,
-        phone,
-        message,
-        source: "Форма обратной связи",
-      });
-      setStatus({
-        kind: "ok",
-        text: "Заявка отправлена! Наш менеджер свяжется с вами в ближайшее время.",
-      });
+      await submitInquiry({ name, phone, email, message });
+      setStatus("ok");
       setName("");
-      setEmail("");
       setPhone("");
+      setEmail("");
       setMessage("");
-    } catch (err) {
-      setStatus({
-        kind: "err",
-        text: err instanceof Error ? err.message : "Не удалось отправить заявку",
-      });
+    } catch {
+      setStatus("err");
     } finally {
       setSubmitting(false);
     }
   };
 
   return (
-    <section id="inquiry-form" className="section" style={{ paddingTop: 20 }}>
+    <section id="inquiry-form" className="section" style={{ paddingTop: 24 }}>
       <div className="container">
-        <div className="inquiry-card">
-          <div className="section-header section-header--center" style={{ marginBottom: 12 }}>
-            <span className="section-kicker">Обратная связь</span>
+        <div className="inquiry-grid">
+          <div>
+            <span className="section-eyebrow">Быстрый старт</span>
             <h2 className="section-title">Остались вопросы?</h2>
             <p className="section-lead">
-              Оставьте контакты — мы подберём оптимальный комплекс средств Effect, рассчитаем экономику и подготовим коммерческое предложение.
+              Оставьте заявку — технолог ТМ Effect подберёт оптимальный комплекс
+              средств, рассчитает расход концентратов и подготовит коммерческое
+              предложение.
             </p>
           </div>
 
@@ -66,59 +62,58 @@ export function InquiryFormSection({ prefillMessage }: InquiryFormSectionProps) 
             <div className="inquiry-form__row">
               <input
                 type="text"
-                className="pill-input"
+                className="inquiry-input"
                 placeholder="Ваше имя *"
-                required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-              />
-              <input
-                type="email"
-                className="pill-input"
-                placeholder="E-mail"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                required
               />
               <input
                 type="tel"
-                className="pill-input"
+                className="inquiry-input"
                 placeholder="Телефон *"
-                required
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
               />
             </div>
 
+            <div style={{ marginBottom: 14 }}>
+              <input
+                type="email"
+                className="inquiry-input"
+                placeholder="E-mail"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+              />
+            </div>
+
             <textarea
-              className="pill-textarea"
-              placeholder="Ваш вопрос, задача или интересующие средства"
+              className="inquiry-textarea"
+              placeholder="Опишите задачу, объект или интересующие средства ТМ Effect..."
               value={message}
               onChange={(e) => setMessage(e.target.value)}
             />
 
-            {status && (
-              <div
-                className={`inquiry-status ${
-                  status.kind === "ok" ? "inquiry-status--ok" : "inquiry-status--err"
-                }`}
-              >
-                {status.text}
+            <button
+              type="submit"
+              className="btn btn--primary"
+              disabled={submitting}
+              style={{ width: "100%" }}
+            >
+              <Send size={15} />
+              <span>{submitting ? "Отправка..." : "Отправить запрос"}</span>
+            </button>
+
+            {status === "ok" && (
+              <div className="inquiry-status inquiry-status--ok">
+                Запрос принят! Менеджер свяжется с вами в ближайшее время.
               </div>
             )}
-
-            <div className="inquiry-form__footer">
-              <span style={{ fontSize: 12.5, color: "#5a5953" }}>
-                Нажимая кнопку, вы соглашаетесь на обработку персональных данных.
-              </span>
-              <button
-                type="submit"
-                className="btn-leaf btn-leaf--primary"
-                disabled={submitting}
-              >
-                <Send size={15} />
-                <span>{submitting ? "Отправка..." : "Получить предложение"}</span>
-              </button>
-            </div>
+            {status === "err" && (
+              <div className="inquiry-status inquiry-status--err">
+                Пожалуйста, укажите имя и телефон или e-mail для связи.
+              </div>
+            )}
           </form>
         </div>
       </div>

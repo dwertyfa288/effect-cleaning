@@ -4,7 +4,6 @@ import { AdminApp } from "./components/admin/AdminApp";
 import { AdvantagesSection } from "./components/public/AdvantagesSection";
 import { CasesSection } from "./components/public/CasesSection";
 import { CatalogSection } from "./components/public/CatalogSection";
-import { DosingSection } from "./components/public/DosingSection";
 import { Footer } from "./components/public/Footer";
 import { Header } from "./components/public/Header";
 import { Hero } from "./components/public/Hero";
@@ -22,9 +21,9 @@ function isAdminPath(): boolean {
 }
 
 export function App() {
+  const [adminMode, setAdminMode] = useState(isAdminPath);
   const [content, setContent] = useState<SiteContent | null>(null);
-  const [error, setError] = useState("");
-  const [adminMode, setAdminMode] = useState<boolean>(isAdminPath);
+  const [loadError, setLoadError] = useState("");
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [inquiryPrefill, setInquiryPrefill] = useState("");
 
@@ -32,14 +31,14 @@ export function App() {
     try {
       const data = await fetchSiteContent();
       setContent(data);
-      setError("");
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Не удалось загрузить данные");
+      setLoadError("");
+    } catch {
+      setLoadError("Не удалось загрузить данные сайта. Проверьте подключение к серверу.");
     }
   }, []);
 
   useEffect(() => {
-    loadContent();
+    void loadContent();
   }, [loadContent]);
 
   useEffect(() => {
@@ -48,36 +47,66 @@ export function App() {
     return () => window.removeEventListener("popstate", onPopState);
   }, []);
 
-  const navigateTo = (path: string) => {
-    window.history.pushState({}, "", path);
-    setAdminMode(path.startsWith("/admin"));
-    window.scrollTo({ top: 0, behavior: "smooth" });
+  const openAdmin = () => {
+    window.history.pushState({}, "", "/admin");
+    setAdminMode(true);
+    window.scrollTo({ top: 0 });
+  };
+
+  const openPublicSite = () => {
+    window.history.pushState({}, "", "/");
+    setAdminMode(false);
+    void loadContent();
+    window.scrollTo({ top: 0 });
   };
 
   const scrollToInquiry = (prefill = "") => {
     if (prefill) {
-      setInquiryPrefill(`Интересует средство: ${prefill}`);
+      setInquiryPrefill(prefill);
     }
-    const target = document.getElementById("inquiry-form");
-    target?.scrollIntoView({ behavior: "smooth" });
+    const el = document.getElementById("inquiry-form");
+    el?.scrollIntoView({ behavior: "smooth" });
   };
 
-  const handleSelectProductById = (productId: string) => {
-    if (!content) {
-      return;
-    }
+  const selectProductById = (productId: string) => {
+    if (!content) return;
     const found = content.catalog.products.find((p) => p.id === productId);
     if (found) {
       setSelectedProduct(found);
     }
   };
 
-  if (error) {
+  if (adminMode) {
+    if (!content) {
+      return (
+        <div className="container" style={{ padding: "120px 24px", textAlign: "center" }}>
+          <p className="section-lead" style={{ margin: "0 auto" }}>
+            Загрузка админ-панели...
+          </p>
+        </div>
+      );
+    }
     return (
-      <div style={{ padding: 48, textAlign: "center" }}>
-        <h2>Ошибка загрузки данных</h2>
-        <p>{error}</p>
-        <button type="button" className="btn-leaf btn-leaf--primary" onClick={loadContent}>
+      <AdminApp
+        content={content}
+        onRefreshContent={loadContent}
+        onBackToSite={openPublicSite}
+      />
+    );
+  }
+
+  if (loadError) {
+    return (
+      <div className="container" style={{ padding: "80px 24px", textAlign: "center" }}>
+        <h2 className="section-title">Ошибка загрузки</h2>
+        <p className="section-lead" style={{ margin: "12px auto 24px" }}>
+          {loadError}
+        </p>
+        <button
+          type="button"
+          className="btn btn--primary"
+          onClick={() => void loadContent()}
+        >
           Повторить
         </button>
       </div>
@@ -86,28 +115,11 @@ export function App() {
 
   if (!content) {
     return (
-      <div
-        style={{
-          minHeight: "100vh",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          background: "#fff1e7",
-          fontWeight: 700,
-        }}
-      >
-        Загрузка каталога Effect...
+      <div className="container" style={{ padding: "120px 24px", textAlign: "center" }}>
+        <p className="section-lead" style={{ margin: "0 auto" }}>
+          Загрузка каталога Effect...
+        </p>
       </div>
-    );
-  }
-
-  if (adminMode) {
-    return (
-      <AdminApp
-        content={content}
-        onRefreshContent={loadContent}
-        onBackToSite={() => navigateTo("/")}
-      />
     );
   }
 
@@ -115,13 +127,14 @@ export function App() {
     <>
       <Header
         hero={content.hero}
+        onOpenAdmin={openAdmin}
         onOpenInquiry={() => scrollToInquiry()}
-        onOpenAdmin={() => navigateTo("/admin")}
       />
 
       <main>
         <Hero
           hero={content.hero}
+          featuredProductImage={content.advantages.centerImage}
           productCount={content.catalog.products.length}
           solutionCount={content.solutions.items.length}
           onOpenInquiry={() => scrollToInquiry()}
@@ -131,36 +144,33 @@ export function App() {
         <AdvantagesSection advantages={content.advantages} />
         <SolutionsSection
           solutions={content.solutions}
-          onSelectProductId={handleSelectProductById}
+          onSelectProductById={selectProductById}
           onOpenInquiry={() => scrollToInquiry()}
         />
         <CatalogSection
           catalog={content.catalog}
-          onSelectProduct={(prod) => setSelectedProduct(prod)}
+          onSelectProduct={setSelectedProduct}
         />
-        <SavingsSection savings={content.savings} />
-        <DosingSection dosing={content.dosing} />
+        <SavingsSection savings={content.savings} dosing={content.dosing} />
         <TrainingSection
           training={content.training}
-          onOpenInquiry={() => scrollToInquiry("Запись на обучение персонала")}
+          onOpenInquiry={() =>
+            scrollToInquiry("Интересует обучение сотрудников по применению продукции Effect")
+          }
         />
-        <CasesSection
-          cases={content.cases}
-          onOpenInquiry={() => scrollToInquiry()}
-        />
+        <CasesSection cases={content.cases} />
         <ManagersSection managers={content.managers} />
         <InquiryFormSection prefillMessage={inquiryPrefill} />
       </main>
 
-      <Footer
-        footer={content.footer}
-        onOpenAdmin={() => navigateTo("/admin")}
-      />
+      <Footer footer={content.footer} onOpenAdmin={openAdmin} />
 
       <ProductModal
         product={selectedProduct}
         onClose={() => setSelectedProduct(null)}
-        onRequestProduct={(name) => scrollToInquiry(name)}
+        onRequestProduct={(name) =>
+          scrollToInquiry(`Интересует продукция: ${name}. Прошу направить прайс-лист и условия поставки.`)
+        }
       />
     </>
   );

@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import type { TrainingSection as TrainingData } from "../../types/content";
 
 interface TrainingSectionProps {
@@ -5,33 +6,34 @@ interface TrainingSectionProps {
   onOpenInquiry: () => void;
 }
 
-export function TrainingSection({ training, onOpenInquiry }: TrainingSectionProps) {
+export function TrainingSection({
+  training,
+  onOpenInquiry,
+}: TrainingSectionProps) {
   return (
     <section id="prof-edu" className="section">
-      <div className="container">
-        <div className="training-layout">
-          <div className="training-body">
-            <span className="section-kicker">Экспертиза технологов</span>
-            <h2 className="section-title" style={{ marginBottom: 6 }}>
-              {training.title}
-            </h2>
-            {training.paragraphs.map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
-            ))}
-            <div style={{ marginTop: 8 }}>
-              <button
-                type="button"
-                className="btn-leaf btn-leaf--primary"
-                onClick={onOpenInquiry}
-              >
-                Записаться на тренинг
-              </button>
-            </div>
-          </div>
+      <div className="container training-split">
+        <div className="training-body">
+          <span className="section-eyebrow">Технологическая поддержка</span>
+          <h2 className="section-title" style={{ marginBottom: 24 }}>
+            {training.title}
+          </h2>
+          {training.paragraphs.map((text, idx) => (
+            <p key={idx}>{text}</p>
+          ))}
+          <button
+            type="button"
+            className="btn btn--primary"
+            style={{ marginTop: 12 }}
+            onClick={onOpenInquiry}
+          >
+            <span>Записаться на тренинг</span>
+            <ArrowRight size={16} />
+          </button>
+        </div>
 
-          <div className="curved-media-frame">
-            {training.image && <img src={training.image} alt={training.title} />}
-          </div>
+        <div className="training-photo">
+          <img src={training.image} alt={training.title} />
         </div>
       </div>
     </section>
