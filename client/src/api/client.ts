@@ -41,7 +41,10 @@ async function handleResponse<T>(response: Response): Promise<T> {
 }
 
 export async function fetchSiteContent(): Promise<SiteContent> {
-  const res = await fetch("/api/content");
+  const contentUrl = window.location.hostname.endsWith(".github.io")
+    ? "/effect-cleaning/content.json"
+    : "/api/content";
+  const res = await fetch(contentUrl);
   return handleResponse<SiteContent>(res);
 }
 

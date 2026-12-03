@@ -1,0 +1,45 @@
+name: Deploy Pages
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: client/package-lock.json
+      - run: npm ci --prefix client
+      - run: npm run build --prefix client -- --base=/effect-cleaning/
+      - name: Prepare static content
+        run: |
+          cp -r assets client/dist/assets
+          python3 - <<'PY'
+          import pathlib
+          root = pathlib.Path('client/dist')
+          content = pathlib.Path('data/content.json').read_text(encoding='utf-8')
+          (root / 'content.json').write_text(content.replace('/assets/', '/effect-cleaning/assets/'), encoding='utf-8')
+          for path in (root / 'static').glob('*.css'):
+              text = path.read_text(encoding='utf-8')
+              path.write_text(text.replace('/assets/', '/effect-cleaning/assets/'), encoding='utf-8')
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: client/dist
+      - uses: actions/deploy-pages@v4
+        id: deployment
