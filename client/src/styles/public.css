@@ -1045,38 +1045,23 @@
   color: rgba(255, 255, 255, 0.84);
 }
 
-.dosing-split {
-  margin-top: 72px;
-  padding-top: 72px;
+.dark-divider {
+  border: none;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 72px 0;
+}
+
+.dosing-split {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1.05fr;
   gap: 48px;
-  align-items: center;
-}
-
-.dosing-media {
-  display: grid;
-  grid-template-columns: 1.35fr 0.65fr;
-  gap: 16px;
-}
-
-.dosing-media__item {
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  background: rgba(255, 255, 255, 0.08);
-  aspect-ratio: 4 / 3;
-}
-
-.dosing-media__item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  align-items: start;
+  scroll-margin-top: 110px;
 }
 
 .dosing-points {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex-direction: column;
   gap: 14px;
   margin-top: 28px;
 }
@@ -1084,11 +1069,104 @@
 .dosing-point {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 18px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dosing-point__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 0;
+}
+
+.dosing-point__text {
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.84);
+  margin: 0;
+}
+
+.dosing-media {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dosing-media__pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.dosing-media__card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 14px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.dosing-media__card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dosing-media__card--cover {
+  padding: 0;
+}
+
+.dosing-media__card--cover img {
+  object-fit: cover;
+}
+
+.dosing-equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.dosing-equipment-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 16px;
-  padding: 16px 18px;
-  font-size: 13.5px;
-  line-height: 1.45;
-  color: rgba(255, 255, 255, 0.86);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.dosing-equipment-card__thumb {
+  width: 100%;
+  height: 86px;
+  border-radius: 12px;
+  background: var(--color-surface);
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dosing-equipment-card__thumb img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.dosing-equipment-card__title {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-surface);
 }
 
 .training-split {
