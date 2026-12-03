@@ -1,0 +1,2053 @@
+{
+  "hero": {
+    "title": "Профессиональная химия Effect",
+    "subtitle": "Комплексные решения\nдля клининга и HoReCa",
+    "image": "/assets/images/cleaning-opening_5d1f23a8.jpg",
+    "badge": "ТМ Effect — Завод «Ступинский химический завод»",
+    "phone": "+7 (495) 642-13-76",
+    "email": "info@cxz.ru",
+    "nav": [
+      {
+        "href": "#eff-advant",
+        "label": "Преимущества"
+      },
+      {
+        "href": "#eff-custom",
+        "label": "Комплексные решения"
+      },
+      {
+        "href": "#eff-catalog",
+        "label": "Каталог"
+      },
+      {
+        "href": "#clean-save",
+        "label": "Как сэкономить"
+      },
+      {
+        "href": "#mix-sys",
+        "label": "Системы дозации и смешивания"
+      },
+      {
+        "href": "#prof-edu",
+        "label": "Обучение сотрудников"
+      },
+      {
+        "href": "#clean-cases",
+        "label": "Кейсы"
+      },
+      {
+        "href": "#clean-mngr",
+        "label": "Связаться с нами"
+      }
+    ]
+  },
+  "support": {
+    "title": "Поддержка клиентов на всех этапах работы",
+    "subtitle": "",
+    "image": "/assets/images/pic-solutions_fcdd8cae.jpg",
+    "items": [
+      {
+        "id": "sup-1",
+        "icon": "/assets/images/icon-sol01_1a9576b0.png",
+        "title": "",
+        "description": "Улучшение имиджа российских производителей профессиональной химии"
+      },
+      {
+        "id": "sup-2",
+        "icon": "/assets/images/icon-sol02_8534f77d.png",
+        "title": "",
+        "description": "Повышение культуры потребления профессиональной химии"
+      }
+    ]
+  },
+  "advantages": {
+    "title": "Почему выбирают Effect?",
+    "subtitle": "Вся продукция разрабатывается совместно с Научно-исследовательским институтом бытовой химии «РОССА» и проходит множество испытаний на эффективность и безопасность. Мы постоянно работаем над расширением ассортимента и улучшаем рецептуры на основе отзывов клиентов. Средства поставляются в удобной таре или флаконах с дозирующей системой.",
+    "centerImage": "/assets/images/effect_canister_center.jpg",
+    "items": [
+      {
+        "id": "adv-1",
+        "icon": "/assets/images/icon-eff01_9ba4d806.png",
+        "title": "Системы дозации",
+        "description": "Оборудование для дозации помогает подготовить продукт к работе и экономно его использовать. Мы безвозмездно предоставляем системы дозации при соблюдении коммерческих условий."
+      },
+      {
+        "id": "adv-2",
+        "icon": "/assets/images/icon-eff02_558bdeb3.png",
+        "title": "Широкая сеть дистрибуции",
+        "description": "Дистрибьюторы ТМ Effect работают во всех регионах России и странах СНГ. Благодаря развитой логистике доставка продукции осуществляется оперативно и в срок."
+      },
+      {
+        "id": "adv-3",
+        "icon": "/assets/images/icon-eff03_42592de6.png",
+        "title": "Обучение персонала",
+        "description": "Наши технологи проведут вводный тренинг по применению продукции для ваших менеджеров и линейного персонала. При необходимости вы сможете запросить дополнительную консультацию."
+      },
+      {
+        "id": "adv-4",
+        "icon": "/assets/images/icon-eff04_d5e15bd3.png",
+        "title": "Полный цикл производства",
+        "description": "Мы самостоятельно разрабатываем рецептуры, производим тару и печатаем этикетки. Это позволяет нам не зависеть от сторонних подрядчиков, сохранять конкурентные цены и оперативно реагировать на потребности клиентов."
+      },
+      {
+        "id": "adv-5",
+        "icon": "/assets/images/icon-eff05_06445c5f.png",
+        "title": "Стабильные рецептуры",
+        "description": "Понимая важность стабильности рецептур от партии к партии, мы строго контролируем производство на каждом этапе."
+      },
+      {
+        "id": "adv-6",
+        "icon": "/assets/images/icon-eff06_7d9813ce.png",
+        "title": "Персональная работа с дистрибьюторами",
+        "description": "Мы за честное сотрудничество, поэтому тщательно следим за демпингом на рынке, предоставляем партнерам маркетинговую поддержку и сведения о рекомендуемых розничных ценах."
+      }
+    ],
+    "testimonial": {
+      "quote": "За непродолжительное время нашего сотрудничества, мы убедились в высоком качестве продукции Effect, превосходящем не только российскую, но и иностранную продукцию.",
+      "author": "АЛЕКСАНДРА СЕРГЕЕВА",
+      "role": "сотрудник клининговой службы «AELITA»",
+      "image": "/assets/images/cl-lady_1d4272b5.png"
+    }
+  },
+  "solutions": {
+    "title": "Готовые решения для бизнеса",
+    "subtitle": "Effect Solution - комплексные решения по уборке расчитаны на удовлетворение потребностей различных отраслей бизнеса. Оптимально подобранный набор средств гарантирует экономную уборку с учётом современных требований гигиены экологии и охраны труда.",
+    "items": [
+      {
+        "id": "556",
+        "name": "Отель",
+        "description": "Для поддержания чистоты в номерном фонде и на территории отеля мы предлагаем линию средств для комплексного решения задач по уборке: уборка поверхностей и напольного покрытия, чистка стёкол и зеркал, уборка санузлов. Все средства действуют эффективно, не требуют усилий, не оставляют после себя запаха.",
+        "image": "/assets/images/f770d46674953fa7fd745f03bcb3b7ad_12090a5b.jpg",
+        "products": [
+          {
+            "productId": "173",
+            "image": "/assets/images/0d429f07d9e490e290a253238041035f_2eec1684.jpg",
+            "name": "Чистящее средство «Effect ALFA 101»"
+          },
+          {
+            "productId": "376",
+            "image": "/assets/images/3b52d811929f03d40768bd01f4c51f12_cf7b0cc9.jpg",
+            "name": "Чистящее средство «Effect DELTA 404»"
+          },
+          {
+            "productId": "177",
+            "image": "/assets/images/c7aae582328bb4d9ac7446ff6bf09989_be015082.jpg",
+            "name": "Чистящее средство «Effect DELTA 401»"
+          },
+          {
+            "productId": "388",
+            "image": "/assets/images/9941fcbd8310a150155bfa97999a0999_037461ab.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 702»"
+          },
+          {
+            "productId": "381",
+            "image": "/assets/images/cd13d7f347cb3b93cd4ada406710a387_30f62bc3.jpg",
+            "name": "Чистящее средство «Effect DELTA 416»"
+          },
+          {
+            "productId": "372",
+            "image": "/assets/images/8d3c26d3f400b401ea4277dee7149030_12dca56d.jpg",
+            "name": "Чистящее средство «Effect DELTA 402»"
+          },
+          {
+            "productId": "375",
+            "image": "/assets/images/ad275bc8b7821eed50f1faf3f27f73fb_0553683f.jpg",
+            "name": "Чистящее средство «Effect DELTA 403»"
+          },
+          {
+            "productId": "390",
+            "image": "/assets/images/239237d230696e31373d8b3e496628a0_25ae14a0.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 704»"
+          },
+          {
+            "productId": "391",
+            "image": "/assets/images/1ef286992b8f716c66705b52cbbffcda_35418e51.jpg",
+            "name": "Чистящее средство «Effect SIGMA 601»"
+          }
+        ]
+      },
+      {
+        "id": "557",
+        "name": "Прачечная",
+        "description": "Профессиональная химия для прачечных и химчисток Для стирки текстиля в промышленных масштабах, в том числе гостиничного, мы предлагаем стиральные порошки с эффектом отбеливания, жидкие моющие средства для цветных и деликатных тканей, пятновыводители и отбеливатели. Наша продукция справляется с самыми сложными пятнами, при этом не повреждает ткани.",
+        "image": "/assets/images/6f1cc6e9878dd01619c6744f207a720c_788195d8.jpg",
+        "products": [
+          {
+            "productId": "375",
+            "image": "/assets/images/ad275bc8b7821eed50f1faf3f27f73fb_0553683f.jpg",
+            "name": "Чистящее средство «Effect DELTA 403»"
+          },
+          {
+            "productId": "383",
+            "image": "/assets/images/2e494199161a58d5f49525b18c7d8e1b_1238f213.jpg",
+            "name": "Чистящее средство «Effect OMEGA 502»"
+          },
+          {
+            "productId": "382",
+            "image": "/assets/images/8de057be41569d931b715c0cb1e9377b_3d98b125.jpg",
+            "name": "Чистящее средство «Effect OMEGA 501»"
+          },
+          {
+            "productId": "386",
+            "image": "/assets/images/dad7c77f12b6d72e4effda4c780c4fa4_4f304290.png",
+            "name": "Чистящее средство «Effect OMEGA 506»"
+          },
+          {
+            "productId": "384",
+            "image": "/assets/images/a606a2a7cb7c3effbf2d576b758e1c3a_626ad12f.jpg",
+            "name": "Чистящее средство «Effect OMEGA 503»"
+          },
+          {
+            "productId": "181",
+            "image": "/assets/images/e7acaf2ca76ce7c4ab9ebdddef7fbf8b_7af15996.jpg",
+            "name": "Чистящее средство «Effect OMEGA 504»"
+          },
+          {
+            "productId": "385",
+            "image": "/assets/images/008853a8fa1d4ac6972e4b9ebe29cb44_7df462f3.jpg",
+            "name": "Чистящее средство «Effect OMEGA 505»"
+          }
+        ]
+      },
+      {
+        "id": "558",
+        "name": "Ресторан",
+        "description": "Для предприятий общественного питания мы создали продукты, которые отвечают всем требованиям безопасности и справляются с самыми сложными жировыми загрязнениями на деликатных поверхностях. Средства одинаково эффективны независимо от жесткости воды. Подходят для уборки на кухне, мытья посуды и бытовой техники.",
+        "image": "/assets/images/535b9f0e9d06c9683c1c27103f803751_9fb5d85d.jpg",
+        "products": [
+          {
+            "productId": "178",
+            "image": "/assets/images/71d313d96b9b6a1075b1ec446838318e_0a956636.jpg",
+            "name": "Чистящее средство «Effect VITA 203»"
+          },
+          {
+            "productId": "172",
+            "image": "/assets/images/92afac11b8a5a416778721d20835c41f_4dd33d7a.jpg",
+            "name": "Чистящее средство «Effect VITA 204»"
+          },
+          {
+            "productId": "179",
+            "image": "/assets/images/901ab4709a9bb23ad3591c038af0847a_d32c0722.jpg",
+            "name": "Чистящее средство «Effect VITA 202»"
+          },
+          {
+            "productId": "367",
+            "image": "/assets/images/d88fb5e9e48de9b651d47278395bfc32_99b3dd53.jpg",
+            "name": "Чистящее средство «Effect ALFA 106»"
+          },
+          {
+            "productId": "368",
+            "image": "/assets/images/b11b4c55a5aea39afaa269d86c17b9d0_e0e07c82.jpg",
+            "name": "Чистящее средство «Effect VITA 201»"
+          },
+          {
+            "productId": "174",
+            "image": "/assets/images/f8be4d7ea36f222f3b246f51131d899e_445c3524.jpg",
+            "name": "Чистящее средство «Effect GAMMA 301»"
+          },
+          {
+            "productId": "175",
+            "image": "/assets/images/bba02a25585c4505feb2cd255a3714ba_b3150492.jpg",
+            "name": "Чистящее средство «Effect GAMMA 302»"
+          },
+          {
+            "productId": "176",
+            "image": "/assets/images/0ff5828a6fbdf5ac313a46723d5efb78_d58b1de4.jpg",
+            "name": "Чистящее средство «Effect GAMMA 303»"
+          },
+          {
+            "productId": "365",
+            "image": "/assets/images/ba4fbec5bc32595da2b103a552e3596c_cbaef9c1.jpg",
+            "name": "Чистящее средство «Effect ALFA 104»"
+          },
+          {
+            "productId": "381",
+            "image": "/assets/images/cd13d7f347cb3b93cd4ada406710a387_30f62bc3.jpg",
+            "name": "Чистящее средство «Effect DELTA 416»"
+          },
+          {
+            "productId": "392",
+            "image": "/assets/images/0c1f87604fcd99eea8099c408c7995a8_c6964d22.jpg",
+            "name": "Чистящее средство «Effect SIGMA 602»"
+          }
+        ]
+      },
+      {
+        "id": "559",
+        "name": "Клининг",
+        "description": "При участии клининговых компаний-партнеров мы разработали продукты для глубокой очистки любых видов поверхностей. Они справляются даже с самыми застарелыми загрязнениями и удаляют неприятные запахи.",
+        "image": "/assets/images/e4ee46d19c5dd26c45e5cf8fc1543f1f_03a88a9e.jpg",
+        "products": [
+          {
+            "productId": "173",
+            "image": "/assets/images/0d429f07d9e490e290a253238041035f_2eec1684.jpg",
+            "name": "Чистящее средство «Effect ALFA 101»"
+          },
+          {
+            "productId": "180",
+            "image": "/assets/images/f84751ad5306c08c0de71ddb1176ac74_da7e4f86.jpg",
+            "name": "Чистящее средство «Effect ALFA 102»"
+          },
+          {
+            "productId": "367",
+            "image": "/assets/images/d88fb5e9e48de9b651d47278395bfc32_99b3dd53.jpg",
+            "name": "Чистящее средство «Effect ALFA 106»"
+          },
+          {
+            "productId": "365",
+            "image": "/assets/images/ba4fbec5bc32595da2b103a552e3596c_cbaef9c1.jpg",
+            "name": "Чистящее средство «Effect ALFA 104»"
+          },
+          {
+            "productId": "376",
+            "image": "/assets/images/3b52d811929f03d40768bd01f4c51f12_cf7b0cc9.jpg",
+            "name": "Чистящее средство «Effect DELTA 404»"
+          },
+          {
+            "productId": "377",
+            "image": "/assets/images/7343c33c1c5490891368e08a0d1380ae_63440d4d.jpg",
+            "name": "Чистящее средство «Effect DELTA 405»"
+          },
+          {
+            "productId": "380",
+            "image": "/assets/images/3fb6047fe854077811fbfdb349113569_cf876af9.jpg",
+            "name": "Чистящее средство «Effect DELTA 413»"
+          },
+          {
+            "productId": "379",
+            "image": "/assets/images/5403d848f1c2bb5e0b0b5a82b49e90c4_6205174b.jpg",
+            "name": "Чистящее средство «Effect DELTA 412»"
+          },
+          {
+            "productId": "381",
+            "image": "/assets/images/cd13d7f347cb3b93cd4ada406710a387_30f62bc3.jpg",
+            "name": "Чистящее средство «Effect DELTA 416»"
+          },
+          {
+            "productId": "390",
+            "image": "/assets/images/239237d230696e31373d8b3e496628a0_25ae14a0.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 704»"
+          },
+          {
+            "productId": "392",
+            "image": "/assets/images/0c1f87604fcd99eea8099c408c7995a8_c6964d22.jpg",
+            "name": "Чистящее средство «Effect SIGMA 602»"
+          }
+        ]
+      },
+      {
+        "id": "560",
+        "name": "Спорт",
+        "description": "Для уборки спортивных объектов мы подобрали средства, обеспечивающие гигиеническую чистоту в помещениях различного функционального назначения: спортивные и тренажерные залы, раздевалки, душевые, санузлы, офисные помещения. Все средства действуют быстро и справляются со сложными загрязнениями.",
+        "image": "/assets/images/11e5c51167f5cb5c0d018ce52349fa76_94bd96e2.jpg",
+        "products": [
+          {
+            "productId": "363",
+            "image": "/assets/images/0f3dc35d77df8a9be25bff63ceb5afb7_3f7d9a17.jpg",
+            "name": "Чистящее средство «Effect ALFA 103»"
+          },
+          {
+            "productId": "180",
+            "image": "/assets/images/f84751ad5306c08c0de71ddb1176ac74_da7e4f86.jpg",
+            "name": "Чистящее средство «Effect ALFA 102»"
+          },
+          {
+            "productId": "366",
+            "image": "/assets/images/8213a3041cb038b74d56fcaa81757799_7f7f9b82.jpg",
+            "name": "Чистящее средство «Effect ALFA 105»"
+          },
+          {
+            "productId": "367",
+            "image": "/assets/images/d88fb5e9e48de9b651d47278395bfc32_99b3dd53.jpg",
+            "name": "Чистящее средство «Effect ALFA 106»"
+          },
+          {
+            "productId": "177",
+            "image": "/assets/images/c7aae582328bb4d9ac7446ff6bf09989_be015082.jpg",
+            "name": "Чистящее средство «Effect DELTA 401»"
+          },
+          {
+            "productId": "381",
+            "image": "/assets/images/cd13d7f347cb3b93cd4ada406710a387_30f62bc3.jpg",
+            "name": "Чистящее средство «Effect DELTA 416»"
+          },
+          {
+            "productId": "376",
+            "image": "/assets/images/3b52d811929f03d40768bd01f4c51f12_cf7b0cc9.jpg",
+            "name": "Чистящее средство «Effect DELTA 404»"
+          },
+          {
+            "productId": "388",
+            "image": "/assets/images/9941fcbd8310a150155bfa97999a0999_037461ab.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 702»"
+          },
+          {
+            "productId": "390",
+            "image": "/assets/images/239237d230696e31373d8b3e496628a0_25ae14a0.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 704»"
+          },
+          {
+            "productId": "391",
+            "image": "/assets/images/1ef286992b8f716c66705b52cbbffcda_35418e51.jpg",
+            "name": "Чистящее средство «Effect SIGMA 601»"
+          }
+        ]
+      },
+      {
+        "id": "561",
+        "name": "Муниципалитет",
+        "description": "Для уборки муниципальных учреждений, а также мест общего пользования жилищного фонда мы предлагаем средства, которые эффективно справляются с загрязнениями, при этом, имеют выгодную цену и низкий расход.",
+        "image": "/assets/images/b01ca0e149e21b9306445edca9d8ecab_8c575634.jpg",
+        "products": [
+          {
+            "productId": "367",
+            "image": "/assets/images/d88fb5e9e48de9b651d47278395bfc32_99b3dd53.jpg",
+            "name": "Чистящее средство «Effect ALFA 106»"
+          },
+          {
+            "productId": "376",
+            "image": "/assets/images/3b52d811929f03d40768bd01f4c51f12_cf7b0cc9.jpg",
+            "name": "Чистящее средство «Effect DELTA 404»"
+          },
+          {
+            "productId": "378",
+            "image": "/assets/images/6d8876f07dcc0d32038eb62d354090f1_0d05b37b.jpg",
+            "name": "Чистящее средство «Effect DELTA 406»"
+          },
+          {
+            "productId": "379",
+            "image": "/assets/images/5403d848f1c2bb5e0b0b5a82b49e90c4_6205174b.jpg",
+            "name": "Чистящее средство «Effect DELTA 412»"
+          },
+          {
+            "productId": "380",
+            "image": "/assets/images/3fb6047fe854077811fbfdb349113569_cf876af9.jpg",
+            "name": "Чистящее средство «Effect DELTA 413»"
+          },
+          {
+            "productId": "381",
+            "image": "/assets/images/cd13d7f347cb3b93cd4ada406710a387_30f62bc3.jpg",
+            "name": "Чистящее средство «Effect DELTA 416»"
+          },
+          {
+            "productId": "387",
+            "image": "/assets/images/4f05565db44234d64ea1cb954f07b997_52ce7881.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 701»"
+          },
+          {
+            "productId": "389",
+            "image": "/assets/images/c6e3b048d88e67bb2979c9bdb4e4ba28_2bd520cc.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 703»"
+          },
+          {
+            "productId": "390",
+            "image": "/assets/images/239237d230696e31373d8b3e496628a0_25ae14a0.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 704»"
+          }
+        ]
+      },
+      {
+        "id": "562",
+        "name": "Автосервис",
+        "description": "Для уборки автосалонов и автосервисов мы предлагаем средства, способные очистить пол, стены, оборудование от таких сложных и специфичных загрязнений как смазочные материалы, бензин. Все предлагаемые средства действуют быстро и эффективно, возвращая покрытиям исходную чистоту.",
+        "image": "/assets/images/d13ce6dd3563e18734841a83d1a802b6_0598978a.jpg",
+        "products": [
+          {
+            "productId": "180",
+            "image": "/assets/images/f84751ad5306c08c0de71ddb1176ac74_da7e4f86.jpg",
+            "name": "Чистящее средство «Effect ALFA 102»"
+          },
+          {
+            "productId": "366",
+            "image": "/assets/images/8213a3041cb038b74d56fcaa81757799_7f7f9b82.jpg",
+            "name": "Чистящее средство «Effect ALFA 105»"
+          },
+          {
+            "productId": "375",
+            "image": "/assets/images/ad275bc8b7821eed50f1faf3f27f73fb_0553683f.jpg",
+            "name": "Чистящее средство «Effect DELTA 403»"
+          },
+          {
+            "productId": "376",
+            "image": "/assets/images/3b52d811929f03d40768bd01f4c51f12_cf7b0cc9.jpg",
+            "name": "Чистящее средство «Effect DELTA 404»"
+          },
+          {
+            "productId": "380",
+            "image": "/assets/images/3fb6047fe854077811fbfdb349113569_cf876af9.jpg",
+            "name": "Чистящее средство «Effect DELTA 413»"
+          },
+          {
+            "productId": "381",
+            "image": "/assets/images/cd13d7f347cb3b93cd4ada406710a387_30f62bc3.jpg",
+            "name": "Чистящее средство «Effect DELTA 416»"
+          },
+          {
+            "productId": "390",
+            "image": "/assets/images/239237d230696e31373d8b3e496628a0_25ae14a0.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 704»"
+          }
+        ]
+      },
+      {
+        "id": "563",
+        "name": "Кофейня",
+        "description": "Для обеспечения чистоты в кафе и ресторанах мы предлагаем комплекс средств для решения задач по уборке зала, санузлов, барной стойки, технического обслуживание барного оборудования. В результате уборки нашими средствами, посетителей ежедневно будет радовать сияющая чистота и приятный аромат.",
+        "image": "/assets/images/1f4f718a49c7deb4b02af8c63de13a6b_85bc4913.jpg",
+        "products": [
+          {
+            "productId": "363",
+            "image": "/assets/images/0f3dc35d77df8a9be25bff63ceb5afb7_3f7d9a17.jpg",
+            "name": "Чистящее средство «Effect ALFA 103»"
+          },
+          {
+            "productId": "367",
+            "image": "/assets/images/d88fb5e9e48de9b651d47278395bfc32_99b3dd53.jpg",
+            "name": "Чистящее средство «Effect ALFA 106»"
+          },
+          {
+            "productId": "177",
+            "image": "/assets/images/c7aae582328bb4d9ac7446ff6bf09989_be015082.jpg",
+            "name": "Чистящее средство «Effect DELTA 401»"
+          },
+          {
+            "productId": "381",
+            "image": "/assets/images/cd13d7f347cb3b93cd4ada406710a387_30f62bc3.jpg",
+            "name": "Чистящее средство «Effect DELTA 416»"
+          },
+          {
+            "productId": "368",
+            "image": "/assets/images/b11b4c55a5aea39afaa269d86c17b9d0_e0e07c82.jpg",
+            "name": "Чистящее средство «Effect VITA 201»"
+          },
+          {
+            "productId": "376",
+            "image": "/assets/images/3b52d811929f03d40768bd01f4c51f12_cf7b0cc9.jpg",
+            "name": "Чистящее средство «Effect DELTA 404»"
+          },
+          {
+            "productId": "388",
+            "image": "/assets/images/9941fcbd8310a150155bfa97999a0999_037461ab.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 702»"
+          },
+          {
+            "productId": "375",
+            "image": "/assets/images/ad275bc8b7821eed50f1faf3f27f73fb_0553683f.jpg",
+            "name": "Чистящее средство «Effect DELTA 403»"
+          },
+          {
+            "productId": "390",
+            "image": "/assets/images/239237d230696e31373d8b3e496628a0_25ae14a0.jpg",
+            "name": "Чистящее средство «Effect INTENSIVE 704»"
+          },
+          {
+            "productId": "391",
+            "image": "/assets/images/1ef286992b8f716c66705b52cbbffcda_35418e51.jpg",
+            "name": "Чистящее средство «Effect SIGMA 601»"
+          }
+        ]
+      }
+    ]
+  },
+  "catalog": {
+    "title": "каталог средств «effect»",
+    "subtitle": "В ассортимент ТМ Effect входят высококонцентрированные средства, которые можно применять для удаления загрязнений разной степени сложности. Используя один продукт для разных задач, вы сократите расход средства и сэкономите на логистике.",
+    "filters": {
+      "dirtTypes": [
+        {
+          "id": "40",
+          "label": "Ржавчина"
+        },
+        {
+          "id": "41",
+          "label": "Известковый налёт"
+        },
+        {
+          "id": "42",
+          "label": "Послестроительные загрязнения"
+        },
+        {
+          "id": "43",
+          "label": "Жевательная резинка"
+        },
+        {
+          "id": "66",
+          "label": "Мочевой камень"
+        },
+        {
+          "id": "127",
+          "label": "Птичий помёт"
+        },
+        {
+          "id": "128",
+          "label": "Реагенты"
+        },
+        {
+          "id": "129",
+          "label": "Пыль"
+        },
+        {
+          "id": "130",
+          "label": "Уличные загрязнения"
+        },
+        {
+          "id": "131",
+          "label": "Грибок"
+        },
+        {
+          "id": "132",
+          "label": "Плесень"
+        },
+        {
+          "id": "133",
+          "label": "Жир"
+        },
+        {
+          "id": "134",
+          "label": "Нефте масляные загрязнения"
+        },
+        {
+          "id": "135",
+          "label": "Высолы"
+        },
+        {
+          "id": "136",
+          "label": "Неприятные запахи"
+        },
+        {
+          "id": "137",
+          "label": "Следы шин и обуви"
+        },
+        {
+          "id": "138",
+          "label": "Пятна на ткани"
+        },
+        {
+          "id": "139",
+          "label": "Следы от скотча , клея, силикона"
+        },
+        {
+          "id": "140",
+          "label": "Мыльные разводы"
+        },
+        {
+          "id": "141",
+          "label": "Кровь"
+        },
+        {
+          "id": "142",
+          "label": "Копоть"
+        },
+        {
+          "id": "143",
+          "label": "Накипь"
+        }
+      ],
+      "surfaces": [
+        {
+          "id": "44",
+          "label": "Мрамор"
+        },
+        {
+          "id": "80",
+          "label": "Гранит"
+        },
+        {
+          "id": "82",
+          "label": "Песчаник"
+        },
+        {
+          "id": "85",
+          "label": "Натуральный камень"
+        },
+        {
+          "id": "45",
+          "label": "Керамогранит"
+        },
+        {
+          "id": "46",
+          "label": "Керамика"
+        },
+        {
+          "id": "47",
+          "label": "Искуственный мрамор"
+        },
+        {
+          "id": "48",
+          "label": "Акрил"
+        },
+        {
+          "id": "102",
+          "label": "Cанфаянс и фарфор"
+        },
+        {
+          "id": "103",
+          "label": "Бетон"
+        },
+        {
+          "id": "104",
+          "label": "Брустчатка"
+        },
+        {
+          "id": "105",
+          "label": "Черепица"
+        },
+        {
+          "id": "106",
+          "label": "Пластик"
+        },
+        {
+          "id": "107",
+          "label": "Стекло"
+        },
+        {
+          "id": "108",
+          "label": "Посуда"
+        },
+        {
+          "id": "109",
+          "label": "Ламинат"
+        },
+        {
+          "id": "110",
+          "label": "Паркет"
+        },
+        {
+          "id": "111",
+          "label": "Линолеум"
+        },
+        {
+          "id": "112",
+          "label": "Резина"
+        },
+        {
+          "id": "113",
+          "label": "Дерево"
+        },
+        {
+          "id": "114",
+          "label": "ДСП, ДВП"
+        },
+        {
+          "id": "115",
+          "label": "Хром"
+        },
+        {
+          "id": "116",
+          "label": "Нержавейка"
+        },
+        {
+          "id": "117",
+          "label": "Цветные металлы"
+        },
+        {
+          "id": "118",
+          "label": "Чёрные металлы"
+        },
+        {
+          "id": "119",
+          "label": "Ткани"
+        },
+        {
+          "id": "120",
+          "label": "Дезинфекция"
+        },
+        {
+          "id": "121",
+          "label": "Кожа"
+        },
+        {
+          "id": "122",
+          "label": "Искуственная кожа"
+        },
+        {
+          "id": "123",
+          "label": "Окрашенные поверхности"
+        },
+        {
+          "id": "124",
+          "label": "Ковролин"
+        },
+        {
+          "id": "125",
+          "label": "Воздух"
+        },
+        {
+          "id": "126",
+          "label": "Мытьё рук"
+        }
+      ],
+      "phLevels": [
+        {
+          "id": "49",
+          "label": "Кислотное"
+        },
+        {
+          "id": "50",
+          "label": "Нейтральное"
+        },
+        {
+          "id": "51",
+          "label": "Щелочное"
+        }
+      ],
+      "lines": [
+        {
+          "id": "54",
+          "label": "ALFA"
+        },
+        {
+          "id": "55",
+          "label": "DELTA"
+        },
+        {
+          "id": "56",
+          "label": "OMEGA"
+        },
+        {
+          "id": "57",
+          "label": "GAMMA"
+        },
+        {
+          "id": "58",
+          "label": "VITA"
+        },
+        {
+          "id": "59",
+          "label": "SIGMA"
+        },
+        {
+          "id": "60",
+          "label": "INTENSIVE"
+        }
+      ]
+    },
+    "products": [
+      {
+        "id": "2104",
+        "name": "Effect SIGMA 603",
+        "line": "SIGMA",
+        "shortDescription": "",
+        "fullDescription": "Предназначен для гигиенической обработки рук.\nВходящие в состав добавки смягчают кожу, предупреждая пересушивание. Готов к применению. Применимо для обработки любых водостойких поверхностей.\nСостав\nвода очищенная, глицерин, гидроксиэтилцеллюлоза, пропиленгликоль, карбамид, алкилдиметилбензиламмонийхлорид, дидецилдиметиламмониум хлорид, триэтаноламин, лимонная кислота.\nКонцентрация рабочего состава\nГотовое к применению\nФасовка\n5л., 1 л.",
+        "composition": "",
+        "concentration": "",
+        "packaging": "",
+        "image": "/assets/images/38d5dc2c954a4678f0c3d547dea33c4b_254d813b.png",
+        "detailImage": "/assets/images/6103b2295ce52f07f6557fb5fe0783dc_dbf38880.png",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "173",
+        "name": "Effect ALFA 101",
+        "line": "ALFA",
+        "shortDescription": "Средство для ванн, хромированных кранов и душей, не повреждает поверхности.",
+        "fullDescription": "Подходит для любых видов ванн, хромированных кранов\nи душей. Не повреждает поверхности при ежедневном использовании. Эффективно\nудаляет известковый налет и ржавчину, легко справляется с мыльными потеками.",
+        "composition": "> 5 %, но",
+        "concentration": "Готовое к применению",
+        "packaging": "5 л, 750 мл",
+        "image": "/assets/images/0d429f07d9e490e290a253238041035f_b89553b4.jpg",
+        "detailImage": "/assets/images/f1a12ea22bf9bbc8e5bbe197642dd1e7_066a9283.jpg",
+        "dirtTypeIds": [
+          "40",
+          "41"
+        ],
+        "surfaceIds": [
+          "82",
+          "85",
+          "45",
+          "46",
+          "47",
+          "48",
+          "102",
+          "115",
+          "116"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "180",
+        "name": "Effect ALFA 102",
+        "line": "ALFA",
+        "shortDescription": "Средство для удаления ржавчины, водного камня, известкового налета и чистки кафеля",
+        "fullDescription": "Предназначено для удаления ржавчины, водного камня, известкового налета с унитазов, для чистки кафельной плитки, фаянсовых раковин и любых видов сантехники. Подходит для удаления ржавчины с ткани.\nСостав\n≥ 15 %, но\nКонцентрация рабочего состава\nГотовое к применению\nФасовка\n500 мл, 750 мл, 5 л",
+        "composition": "",
+        "concentration": "",
+        "packaging": "",
+        "image": "/assets/images/f84751ad5306c08c0de71ddb1176ac74_27d2c953.jpg",
+        "detailImage": "/assets/images/0d7bb931ee1d437b85afbcc1f5887d8d_4fcbb914.jpg",
+        "dirtTypeIds": [
+          "40",
+          "41",
+          "66"
+        ],
+        "surfaceIds": [
+          "45",
+          "46",
+          "102"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "363",
+        "name": "Effect ALFA 103",
+        "line": "ALFA",
+        "shortDescription": "Средство для чистки кафельной плитки, ванн, душевых, раковин, кранов и унитазов.",
+        "fullDescription": "Предназначено для чистки и ухода за акриловыми и эмалированными ваннами, душевыми кабинами, раковинами, кранами, кафельной плиткой, унитазами. Средство удаляет известковый налет, ржавчину, мыльные и жировые загрязнения.",
+        "composition": "≥ 5 %, но",
+        "concentration": "Готовое к применению",
+        "packaging": "5 л, 500 мл",
+        "image": "/assets/images/0f3dc35d77df8a9be25bff63ceb5afb7_c0b0f103.jpg",
+        "detailImage": "/assets/images/244dcbc8f331f52f0d08137cc1d7335a_cb41b96d.jpg",
+        "dirtTypeIds": [
+          "40",
+          "41",
+          "66"
+        ],
+        "surfaceIds": [
+          "82",
+          "85",
+          "45",
+          "46",
+          "47",
+          "48",
+          "102",
+          "106",
+          "107",
+          "115",
+          "116"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "365",
+        "name": "Effect ALFA 104",
+        "line": "ALFA",
+        "shortDescription": "Средство для очистки и профилактического ухода за канализационными трубами.",
+        "fullDescription": "Предназначено для очистки и профилактического ухода за\nканализационными трубами. Эффективно растворяет в стоках волосы,\nостатки пищи, жир и другие загрязнения. Нейтрализует неприятные\nзапахи.",
+        "composition": "≥ 5 %, но",
+        "concentration": "Готовое к применению\n(1 доза — 250мл)",
+        "packaging": "5 л, 750 мл",
+        "image": "/assets/images/ba4fbec5bc32595da2b103a552e3596c_6aea698e.jpg",
+        "detailImage": "/assets/images/04f397a20cf7dcd3387987ce153cdfdd_a14071d9.jpg",
+        "dirtTypeIds": [
+          "131",
+          "132",
+          "133",
+          "134"
+        ],
+        "surfaceIds": [
+          "45",
+          "46",
+          "102",
+          "118"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "1596",
+        "name": "Effect INTENSIVE 706",
+        "line": "INTENSIVE",
+        "shortDescription": "Средство для удаления граффити",
+        "fullDescription": "Средство предназначено для удаления большинства типов стойких загрязнений: граффити (надписей и рисунков), красок, следов маркера, пигментов, следов битума с различных поверхностей. Эффективно удаляет следы скотча, клея, силикона и лака.",
+        "composition": "",
+        "concentration": "готовое к применению",
+        "packaging": "500 мл, 5 л",
+        "image": "/assets/images/bb2f66debd6bc9e0f456c6adc0e72b16_1689f022.jpg",
+        "detailImage": "/assets/images/e7424844e6ec1f340f02994c59d68bb3_60c57b98.jpg",
+        "dirtTypeIds": [
+          "42",
+          "130"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1595",
+        "name": "Effect OMEGA 510",
+        "line": "OMEGA",
+        "shortDescription": "Основное средство для стирки",
+        "fullDescription": "Предназначено для ручной и машинной стирки во всех типах профессиональных стиральных машин. Эффективно отстирывает любые пятна на всех видах тканей, кроме шерсти и шелка. Может быть использовано как единственное средство для основной стирки, так и в сочетании с бустерами.",
+        "composition": "",
+        "concentration": "0,3 % - 0,5% (в зависимости от степени загрязнения)",
+        "packaging": "20 л",
+        "image": "/assets/images/4ec6afb530d51d9bb879303580dbe9cd_2abe3ccb.jpg",
+        "detailImage": "/assets/images/64794dbd8df03c1a0899f093cfb91bb7_4b0e82df.jpg",
+        "dirtTypeIds": [
+          "133"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1594",
+        "name": "Effect OMEGA 509",
+        "line": "OMEGA",
+        "shortDescription": "Щелочной усилитель стирки",
+        "fullDescription": "Щелочной усилитель стирки предназначен для профессионального использования в воде любой жесткости для удаления стойких жировых и масляных загрязнений. Используется в комбинации со средствами для стирки. Улучшает моющее действие средств на основе поверхностно- активных веществ.",
+        "composition": "",
+        "concentration": "3 - 25 мл на 1 кг сухого белья",
+        "packaging": "20 л",
+        "image": "/assets/images/c27a114d195d0bdea4cba122804cc94d_235236ee.jpg",
+        "detailImage": "/assets/images/d00d694dacd57ea9869e4c6fcc1f8c26_b9f33382.jpg",
+        "dirtTypeIds": [
+          "133"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1593",
+        "name": "Effect OMEGA 508",
+        "line": "OMEGA",
+        "shortDescription": "Энзимный усилитель стирки",
+        "fullDescription": "Предназначен для усиления действия стиральных порошков и жидких средств для стирки. Удаляет жировые, сальные, никотиновые загрязнения, следы от губной помады, крема для обуви, ягод, спиртных напитков, фруктовых соков, кофе, чая и т.д. Усилитель может использоваться как для стирки в стиральных машинах любого типа, так и для ручной стирки.",
+        "composition": "",
+        "concentration": "подбирается в зависимости от степени загрязнения",
+        "packaging": "20 л",
+        "image": "/assets/images/d87c018c14825536406b9235ea4856fb_c4015349.jpg",
+        "detailImage": "/assets/images/e05979967b545267f97353f552506d37_5b3c826e.jpg",
+        "dirtTypeIds": [
+          "133"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1592",
+        "name": "Effect DELTA 417",
+        "line": "DELTA",
+        "shortDescription": "Средство низкопенное для чистки ковровых покрытий и обивки с помощью экстракторной машины",
+        "fullDescription": "Низкопенное моющее средство для глубокой, но щадящей чистки различных текстильных напольных покрытий, мебельной обивки с применением специальных моющих пылесосов, ковромоечных машин экстракторного типа, однодисковых машин с текстильным падом.",
+        "composition": "",
+        "concentration": "3% - 10% раствор",
+        "packaging": "5 л",
+        "image": "/assets/images/c69799a0895a8454cff07aba1b4d14e6_0145ec58.jpg",
+        "detailImage": "/assets/images/8ecc730b2519d0c9812582f7eaed15f5_33351435.jpg",
+        "dirtTypeIds": [
+          "129"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1591",
+        "name": "Effect DELTA 410",
+        "line": "DELTA",
+        "shortDescription": "Универсальное средство для послестроительной уборки",
+        "fullDescription": "Средство предназначено для удаления следов цемента, строительных растворов, солевых отложений, остатков клея, шовных затирок, следов ржавчины с кирпичной кладки, бетона, керамической плитки и других кислотостойких поверхностей.",
+        "composition": "",
+        "concentration": "0,1 %–20 % — ежедневная уборка;\nдо 50 % — генеральная уборка",
+        "packaging": "5 л",
+        "image": "/assets/images/cc9f8a6797aaafe699636f2aa7ef65ac_16bdef72.jpg",
+        "detailImage": "/assets/images/75fe8622e6529e7cc609ae8e0e31e00c_728eb735.jpg",
+        "dirtTypeIds": [
+          "40",
+          "42"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1590",
+        "name": "Effect VITA 207",
+        "line": "VITA",
+        "shortDescription": "Порошок для очистки кофемашин и термопотов от остатков накипи",
+        "fullDescription": "Порошок эффективно удаляет накипь и известковый налет в кофемашинах всех типов, чайниках, термопотах и других нагревательных элементах. Средство не оставляет посторонних запахов, не вызывает коррозию и полностью инертно по отношению к уплотняющим материалам.",
+        "composition": "",
+        "concentration": "10% - 20% раствор",
+        "packaging": "500 г",
+        "image": "/assets/images/4fefa86bf4dc51b5812db050091a451f_a23864f2.jpg",
+        "detailImage": "/assets/images/81e06e082a002c2cf902529ce61c970d_e444dda7.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1589",
+        "name": "Effect VITA 206",
+        "line": "VITA",
+        "shortDescription": "Средство для очистки капучинаторов в профессиональных кофемашинах",
+        "fullDescription": "Средство предназначено для чистки пароотводных трубок, молочных систем, капучинаторов и питчеров (молочников) от остатков молока. Средство позволяет быстро размягчать и удалять молочный протеин, молочный камень, пенный налет, накипь. Средство не оставляет разводов, следов и постороннего запаха. Хорошо прочищает каналы, в которых остается молоко после приготовления молочной пены, даже после поведения очистки системы в ручную. Подходит для всех систем вспенивания молока.",
+        "composition": "",
+        "concentration": "5 % - 6% раствор",
+        "packaging": "1 л",
+        "image": "/assets/images/f88ff46165e10d2b6e2776a565365a54_4ff672cb.jpg",
+        "detailImage": "/assets/images/b4f362607dbb2a545db84439d110c52a_6ae815c8.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1588",
+        "name": "Effect VITA 205",
+        "line": "VITA",
+        "shortDescription": "Порошок для очистки профессиональных кофемашин от остатков кофейных смол и масел",
+        "fullDescription": "Средство быстро и эффективно удаляет остатки кофейных смол и масел в кофейной группе, на сетке жиклера, отверстиях электро-магнитного клапана, на холдере и других деталях профессиональной кофемашины. Бережно относится к внутренним деталям приборов, продлевает срок службы.",
+        "composition": "",
+        "concentration": "3 %–8 % — для чистки холдера;\nдля чистки кофейной группы —готовое к применению",
+        "packaging": "500 г",
+        "image": "/assets/images/72c24f8202f40e12be318b81fa9ef5ac_46f1cc97.jpg",
+        "detailImage": "/assets/images/5c6c3110bc4758b04dc844f263c6d9e4_2730451f.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": [
+          "51"
+        ]
+      },
+      {
+        "id": "1587",
+        "name": "Effect ALFA 107",
+        "line": "ALFA",
+        "shortDescription": "Самозагущающийся гель для сантехники",
+        "fullDescription": "Инновационная формула самозагущающегося геля эффективно удаляет известковый налет, мочевой камень, мыльные и жировые загрязнения, грязь. Предназначено для чистки и ухода за эмалированными ваннами, душевыми кабинами, раковинами, кранами, кафельной плиткой, унитазами и др. поверхностями в ванных комнатах, бассейнах и саунах.",
+        "composition": "",
+        "concentration": "10% - 20% раствор",
+        "packaging": "5 л",
+        "image": "/assets/images/75f12d50ea0b2985c5c4ebbd41659989_d7ecfeba.jpg",
+        "detailImage": "/assets/images/330c5de993a19d9e7a30062e83bb4679_4e8e404a.jpg",
+        "dirtTypeIds": [
+          "41",
+          "66"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "1586",
+        "name": "Effect DELTA 408",
+        "line": "DELTA",
+        "shortDescription": "Универсальный очиститель для полов, внутренних поверхностей и фасадов.",
+        "fullDescription": "Средство предназначено для очистки любых твердых поверхностей: линолеума, ПВХ, керамической плитки, мрамора, гранита, натурального и искусственного камня, ламината, окрашенных поверхностей, изделий из пластика. Подходит для удаления атмосферных загрязнений, пыли, грязи, копоти, в том числе с фасадов зданий и сооружений. Обладает обезжиривающим действием.",
+        "composition": "",
+        "concentration": "0,5% - 1% для слабых загрязнений;\n2% - 5% для сильных загрязнений",
+        "packaging": "5 л",
+        "image": "/assets/images/1cf0343fc1c270089e29ea6e6a4012a2_fb2769b9.jpg",
+        "detailImage": "/assets/images/4b93015e5a79674aac2f3aab57fb802e_8a936148.jpg",
+        "dirtTypeIds": [
+          "42",
+          "127",
+          "129",
+          "133",
+          "134"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "366",
+        "name": "Effect ALFA 105",
+        "line": "ALFA",
+        "shortDescription": "Средство для удаления загрязнений, известкового налёта и ржавчины с унитазов.",
+        "fullDescription": "Предназначено для чистки и удаления устойчивых загрязнений, известкового налёта и ржавчины с поверхности унитазов.",
+        "composition": "> 30 % вода, ≥ 5 %, но",
+        "concentration": "Готовое к применению\nдля сложных загрязнений;\n5% для ежедневного\nприменения",
+        "packaging": "5 л, 750 мл",
+        "image": "/assets/images/8213a3041cb038b74d56fcaa81757799_7e299d11.jpg",
+        "detailImage": "/assets/images/23bfb4d8023dd6a6ddb8c173c1fc103a_343a024e.jpg",
+        "dirtTypeIds": [
+          "40",
+          "41",
+          "66"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "367",
+        "name": "Effect ALFA 106",
+        "line": "ALFA",
+        "shortDescription": "Универсальное чистящее средство для любых поверхностей и областей применения.",
+        "fullDescription": "Универсальное чистящее средство для сантехники, сливов и водостоков, керамической плитки, твердых напольных покрытий, стен, бытовой техники. Эффективно устраняет серый налет, плесень, жир, мыльные потеки.",
+        "composition": "≥ 5 %, но",
+        "concentration": "Готовое к применению",
+        "packaging": "5 л, 750 мл",
+        "image": "/assets/images/d88fb5e9e48de9b651d47278395bfc32_45008cea.jpg",
+        "detailImage": "/assets/images/09c19e7f3a411c65f42e2adfe48510d8_8b0dbe33.jpg",
+        "dirtTypeIds": [
+          "131",
+          "132",
+          "133",
+          "134"
+        ],
+        "surfaceIds": [
+          "45",
+          "46",
+          "47",
+          "48",
+          "102",
+          "103",
+          "106"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "177",
+        "name": "Effect DELTA 401",
+        "line": "DELTA",
+        "shortDescription": "Универсальное и высокопенное средство для ухода за любыми поверхностями.",
+        "fullDescription": "Предназначено для ухода за любыми полами и поверхностями: ламинат, линолеум, паркет, дерево, керамическая плитка, мрамор, пробковое покрытие, пластик, окрашенные поверхности.",
+        "composition": "",
+        "concentration": "0,3%−0,6% (в зависимости\nот степени загрязнений)",
+        "packaging": "1л, 5л",
+        "image": "/assets/images/c7aae582328bb4d9ac7446ff6bf09989_9df6eb0a.jpg",
+        "detailImage": "/assets/images/69c2f823e278b9095e3ef268461f94bf_305591fb.jpg",
+        "dirtTypeIds": [
+          "129",
+          "130",
+          "136"
+        ],
+        "surfaceIds": [
+          "80",
+          "82",
+          "85",
+          "45",
+          "46",
+          "47",
+          "103",
+          "104",
+          "105",
+          "106",
+          "109",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "122"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "372",
+        "name": "Effect DELTA 402",
+        "line": "DELTA",
+        "shortDescription": "Универсальное средство для очистки ковровых покрытий и мягкой мебели",
+        "fullDescription": "Универсальный состав для очистки ковровых покрытий и мягкой мебели от любых загрязнений. Подходит для чистки ткани, велюра, искусственной кожи, пластика и стекол.",
+        "composition": "≥ 5 %, но",
+        "concentration": "0,3%",
+        "packaging": "5л",
+        "image": "/assets/images/8d3c26d3f400b401ea4277dee7149030_2671d649.jpg",
+        "detailImage": "/assets/images/d7b0950c0e3d95976d9a9ca2eaeb3a8e_e85e36ac.jpg",
+        "dirtTypeIds": [
+          "138"
+        ],
+        "surfaceIds": [
+          "119",
+          "121",
+          "122"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "375",
+        "name": "Effect DELTA 403",
+        "line": "DELTA",
+        "shortDescription": "Средство для обработки трудновыводимых пятен на тканях, кроме шерсти и шелка.",
+        "fullDescription": "Предназначен для обработки трудновыводимых пятен перед стиркой и без стирки на изделиях из всех видов тканей, кроме натуральных, шерсти и шелка.",
+        "composition": "≥ 5 %, но",
+        "concentration": "Готовое к применению",
+        "packaging": "5 л, 500 мл",
+        "image": "/assets/images/ad275bc8b7821eed50f1faf3f27f73fb_84de4aa6.jpg",
+        "detailImage": "/assets/images/947c74ef6fa0979a388b16983ce1f8de_faa5d170.jpg",
+        "dirtTypeIds": [
+          "127",
+          "138"
+        ],
+        "surfaceIds": [
+          "121",
+          "122"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "376",
+        "name": "Effect DELTA 404",
+        "line": "DELTA",
+        "shortDescription": "Средство для мытья стекол, зеркал, хрусталя и других блестящих поверхностей.",
+        "fullDescription": "Предназначен для мытья оконных и витринных стекол, зеркал, декоративного хрусталя, фарфора и фаянса, кафеля, панелей, бытовых электроприборов, а также наружных поверхностей холодильников.",
+        "composition": "≥ 5 %, но",
+        "concentration": "10%−100% (в зависимости\nот степени загрязнений)",
+        "packaging": "5 л, 500 мл",
+        "image": "/assets/images/3b52d811929f03d40768bd01f4c51f12_e8abd290.jpg",
+        "detailImage": "/assets/images/e6f5a2d8dc8944ecdf38e0e0cf44e3ed_e05ecc06.jpg",
+        "dirtTypeIds": [
+          "129"
+        ],
+        "surfaceIds": [
+          "106",
+          "107",
+          "115",
+          "116"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "377",
+        "name": "Effect DELTA 405",
+        "line": "DELTA",
+        "shortDescription": "Концентрированное щелочное моющее средство для поломоечных машин.",
+        "fullDescription": "Низкопенное щелочное моющее средство с мощным обезжиривающим действием. Предназначено для мытья полов, в особенности поверхностей из керамогранита и керамической плитки. Удаляет даже стойкие и застарелые загрязнения.",
+        "composition": "≥ 5 %, но",
+        "concentration": "0,5 %−3 % — для\nежедневной уборки;\nдо 30% — для сложных\nзагрязнений и\nгенеральной уборки",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/7343c33c1c5490891368e08a0d1380ae_8b952d4c.jpg",
+        "detailImage": "/assets/images/9fb4390402e8597c5a23617032a7a66a_025e3836.jpg",
+        "dirtTypeIds": [
+          "130",
+          "133"
+        ],
+        "surfaceIds": [
+          "85",
+          "45",
+          "46",
+          "103"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "378",
+        "name": "Effect DELTA 406",
+        "line": "DELTA",
+        "shortDescription": "Средство для глубокой очистки твердых щелочестойких поверхностей.",
+        "fullDescription": "Средство для глубокой очистки твердых щелочестойких поверхностей.\nЭффективно удаляет полимерные защитные и восковые покрытия, полироли на поверхностях пола. Удаляет сложные и застарелые загрязнения.",
+        "composition": "≥5%, но менее 15% соль ЭДТА;\nНПАВ; щелочь;",
+        "concentration": "0,5 %−3 % — для\nежедневной уборки;\nдо 30% — для\nсложных загрязнений\nи генеральной уборки",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/6d8876f07dcc0d32038eb62d354090f1_fbb34998.jpg",
+        "detailImage": "/assets/images/6c64d58b0c0e0dfb2a13cc74e63f8201_e7de57ab.jpg",
+        "dirtTypeIds": [
+          "130",
+          "133",
+          "134",
+          "137"
+        ],
+        "surfaceIds": [
+          "45"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "379",
+        "name": "Effect DELTA 412",
+        "line": "DELTA",
+        "shortDescription": "Нейтральное средство для ухода за любыми полами и поверхностями",
+        "fullDescription": "Предназначен для ухода за любыми полами и поверхностями: ламинатом, линолеумом, паркетом, деревом, мрамором, пластиком, окрашенными поверхностями. Подходит для ручной уборки и для уборки с использованием поломоечных машин.",
+        "composition": "",
+        "concentration": "0,3%−0,6% (в зависимости\nот загрязнений)",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/5403d848f1c2bb5e0b0b5a82b49e90c4_a7203ede.jpg",
+        "detailImage": "/assets/images/6da8c7daea254cadf571c3fc6b0d0c62_9c80ba48.jpg",
+        "dirtTypeIds": [
+          "129",
+          "130",
+          "136"
+        ],
+        "surfaceIds": [
+          "80",
+          "82",
+          "85",
+          "45",
+          "46",
+          "47",
+          "103",
+          "104",
+          "105",
+          "106",
+          "109",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "122"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "380",
+        "name": "Effect DELTA 413",
+        "line": "DELTA",
+        "shortDescription": "Низкопенный щелочной очиститель для мытья полов и других поверхностей.",
+        "fullDescription": "Низкопенный щелочной очиститель предназначен для мытья полов\nи других поверхностей, в том числе с использованием поломоечных машин.Обладает обезжиривающим действием, удаляет даже самые стойкие и застарелые загрязнения.",
+        "composition": "≥ 5 %, но",
+        "concentration": "0,5%−3% (в зависимости\nот загрязнений)",
+        "packaging": "5л",
+        "image": "/assets/images/3fb6047fe854077811fbfdb349113569_52de923b.jpg",
+        "detailImage": "/assets/images/0ef6da93a8a019ca52580628e8217952_90c81a11.jpg",
+        "dirtTypeIds": [
+          "130",
+          "133"
+        ],
+        "surfaceIds": [
+          "85",
+          "45",
+          "46",
+          "103"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "381",
+        "name": "Effect DELTA 416",
+        "line": "DELTA",
+        "shortDescription": "Средство для обезжиривания и очистки любых поверхностей на кухне и в ванной.",
+        "fullDescription": "Предназначено для обезжиривания и очистки любых поверхностей на кухне, в ванной комнате: из нержавеющих и низколегированных сталей, никелевых сплавов, бронзы, меди, олова, латуни, алюминиевых сплавов.",
+        "composition": "≥ 5 %, но",
+        "concentration": "2%−9% (в зависимости\nот загрязнений)",
+        "packaging": "5 л, 500 мл",
+        "image": "/assets/images/cd13d7f347cb3b93cd4ada406710a387_18391001.jpg",
+        "detailImage": "/assets/images/84cc307d16920af6a68060534fc09125_7159cd3f.jpg",
+        "dirtTypeIds": [
+          "127",
+          "128",
+          "129",
+          "130",
+          "133",
+          "134",
+          "137",
+          "139"
+        ],
+        "surfaceIds": [
+          "80",
+          "82",
+          "85",
+          "45",
+          "46",
+          "47",
+          "48",
+          "102",
+          "103",
+          "104",
+          "105",
+          "106",
+          "107",
+          "109",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "115",
+          "116",
+          "117",
+          "118",
+          "122",
+          "123"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "382",
+        "name": "Effect OMEGA 501",
+        "line": "OMEGA",
+        "shortDescription": "Средство для стирки изделий из цветных тканей с системой восстановления яркости.",
+        "fullDescription": "Предназначено для стирки изделий из цветных тканей. Средство с системой защиты и восстановления яркости цвета, с эффектом кондиционирования и смягчения. Удаляет сложные пятна, отлично выполаскивается.",
+        "composition": "≥ 15 %, но",
+        "concentration": "0,4%−1,5% (в зависимости\nот загрязнений)",
+        "packaging": "5 л, 20 л",
+        "image": "/assets/images/8de057be41569d931b715c0cb1e9377b_90b3ad91.jpg",
+        "detailImage": "/assets/images/78c96a2867e5cc20599c45113c660305_f63403d3.jpg",
+        "dirtTypeIds": [
+          "136",
+          "138"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "383",
+        "name": "Effect OMEGA 502",
+        "line": "OMEGA",
+        "shortDescription": "Пятновыводитель с активным кислородом для выведения пятен с ткани.",
+        "fullDescription": "Пятновыводитель предназначен для удаления пятен перед стиркой\nи во время стирки изделий из всех видов тканей.",
+        "composition": "≥ 5 %, но",
+        "concentration": "1,5%−2% (в зависимости\nот загрязнений)",
+        "packaging": "5л",
+        "image": "/assets/images/2e494199161a58d5f49525b18c7d8e1b_c62f5055.jpg",
+        "detailImage": "/assets/images/6733f7eed81424b9027f97c9a73b8e4d_d366de53.jpg",
+        "dirtTypeIds": [
+          "138"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "384",
+        "name": "Effect OMEGA 503",
+        "line": "OMEGA",
+        "shortDescription": "Отбеливающее средство с комплексным действием для тканей и покрытий.",
+        "fullDescription": "Предназначено для отбеливания и замачивания тканей перед стиркой; для чистки ванн, раковин, унитазов и канализационных стоков; для мытья полов, кафельных, пластиковых и эмалированных поверхностей.",
+        "composition": "≥ 5 %, но",
+        "concentration": "Замачивание: 0,2%;\nотбеливание: 0,2%;\nручное мытье полов: 0,4%",
+        "packaging": "5л",
+        "image": "/assets/images/a606a2a7cb7c3effbf2d576b758e1c3a_6a134b35.jpg",
+        "detailImage": "/assets/images/9e625c4413b6767c1e66c25be59dab3a_509053c1.jpg",
+        "dirtTypeIds": [
+          "131",
+          "132",
+          "136",
+          "138"
+        ],
+        "surfaceIds": [
+          "46",
+          "48",
+          "102",
+          "103",
+          "106",
+          "108",
+          "119"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "181",
+        "name": "Effect OMEGA 504",
+        "line": "OMEGA",
+        "shortDescription": "Отбеливатель с активным кислородом для всех видов тканей.",
+        "fullDescription": "Предназначено для отбеливания, стирки с отбеливанием, удаления пятен с белого и цветного белья из всех видов тканей.",
+        "composition": "≥ 5 %, но",
+        "concentration": "1,5%−2% (в зависимости\nот загрязнений)",
+        "packaging": "5л",
+        "image": "/assets/images/e7acaf2ca76ce7c4ab9ebdddef7fbf8b_d54fa529.jpg",
+        "detailImage": "/assets/images/ded8bf9fc030536608be6cd9349e1cef_40b8cfb6.jpg",
+        "dirtTypeIds": [
+          "138"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "385",
+        "name": "Effect OMEGA 505",
+        "line": "OMEGA",
+        "shortDescription": "Кондиционер для изделий из тканей.",
+        "fullDescription": "Кондиционер обеспечивает мягкость и приятный аромат вещей. Облегчает глаженье тканей, предотвращает появления заломов, снижает образование катышков на вещах. Специальные добавки обеспечивают грязеотталкивающий эффект.",
+        "composition": "≥ 30 % вода; > 5 %, но",
+        "concentration": "0,4%−1,5%",
+        "packaging": "5 л, 20 л",
+        "image": "/assets/images/008853a8fa1d4ac6972e4b9ebe29cb44_fcb1be56.jpg",
+        "detailImage": "/assets/images/f4c91056734b34433e3d47aef82ee866_030164f3.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "386",
+        "name": "Effect OMEGA 506",
+        "line": "OMEGA",
+        "shortDescription": "Стиральный порошок для удаления белковых загрязнений с эффектом отбеливания.",
+        "fullDescription": "Стиральный порошок для удаления сложных белковых загрязнений\nс эффектом отбеливания. Предназначен для профессионального\nиспользования в прачечных и в быту.",
+        "composition": "≥ 30 % вода; ≥ 5 %, но",
+        "concentration": "2%−3% (в зависимости\nот загрязнений)",
+        "packaging": "10 кг, 25 кг",
+        "image": "/assets/images/dad7c77f12b6d72e4effda4c780c4fa4_c35f23bf.png",
+        "detailImage": "/assets/images/c06ae8eede11258212e3bca684744e6d_a14b612a.png",
+        "dirtTypeIds": [
+          "136",
+          "138"
+        ],
+        "surfaceIds": [
+          "120"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "174",
+        "name": "Effect GAMMA 301",
+        "line": "GAMMA",
+        "shortDescription": "Средство для удаления пригоревших пищевых загрязнений",
+        "fullDescription": "Предназначено для удаления пригоревшей пищи с поверхностей сковород, кастрюль, стеклокерамических плит, а также кухонного оборудования из стеклокерамики, нержавеющей стали, кафеля и материалов, устойчивых к щелочи.",
+        "composition": "> 5 %, но",
+        "concentration": "Готовое к применению",
+        "packaging": "5 л, 500 мл",
+        "image": "/assets/images/f8be4d7ea36f222f3b246f51131d899e_c167a8cb.jpg",
+        "detailImage": "/assets/images/c210959d265d0bcd61308d018ee2efb9_761c6e2b.jpg",
+        "dirtTypeIds": [
+          "133",
+          "134"
+        ],
+        "surfaceIds": [
+          "47",
+          "48",
+          "103",
+          "106",
+          "108",
+          "117"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "175",
+        "name": "Effect GAMMA 302",
+        "line": "GAMMA",
+        "shortDescription": "Средство мгновенного действия для удаления стойких жировых загрязнений и нагара.",
+        "fullDescription": "Средство мгновенного действия для удаления стойких, застарелых жировых загрязнений и нагара. Идеально подходит для плит, микроволновых печей, грилей, вытяжек, конфорок и других поверхностей, устойчивых к щелочи.",
+        "composition": "≥ 5 %, но",
+        "concentration": "Готовое к применению —\nдля сильных загрязнений;\n20% — для ежедневной\nуборки",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/bba02a25585c4505feb2cd255a3714ba_1ad31a08.jpg",
+        "detailImage": "/assets/images/6faa0fb12c0da06d99e9efdc8bbac06c_43432bcf.jpg",
+        "dirtTypeIds": [
+          "133",
+          "134"
+        ],
+        "surfaceIds": [
+          "46",
+          "47",
+          "48",
+          "103",
+          "108",
+          "117"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "176",
+        "name": "Effect GAMMA 303",
+        "line": "GAMMA",
+        "shortDescription": "Универсальный крем для очистки кухонных поверхностей и ванной комнаты.",
+        "fullDescription": "Универсальный крем для очистки кухонных поверхностей и ванной комнаты.\nСодержит микрогранулы и природные компоненты, которые эффективно справляются с жиром, грязью, нагаром и известковым налетом.",
+        "composition": "≥ 30 % мягкий абразивный наполнитель;",
+        "concentration": "Готовое к применению",
+        "packaging": "1л",
+        "image": "/assets/images/0ff5828a6fbdf5ac313a46723d5efb78_6761d701.jpg",
+        "detailImage": "/assets/images/9d3e867b7a4aefc4e74b3b91e47c0bd8_7b22189c.jpg",
+        "dirtTypeIds": [
+          "41",
+          "133",
+          "140"
+        ],
+        "surfaceIds": [
+          "85",
+          "45",
+          "46",
+          "47",
+          "48",
+          "102",
+          "108",
+          "117"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "368",
+        "name": "Effect VITA 201",
+        "line": "VITA",
+        "shortDescription": "Средство для удаления накипи в чайниках и кофеварках.",
+        "fullDescription": "Предназначено для удаления накипи в чайниках и кофеварках. Подходит для применения в гостиницах, ресторанах, офисах, предприятиях общественного питания, санаториях, детских и дошкольных учреждениях.",
+        "composition": "≥ 15 %, но",
+        "concentration": "Для профилактики и\nнесильных загрязнений\n— 50%;\nготовое к\nприменению — для\nсильных загрязнений",
+        "packaging": "5 л",
+        "image": "/assets/images/b11b4c55a5aea39afaa269d86c17b9d0_17a38661.jpg",
+        "detailImage": "/assets/images/5fc2e869311a2e6561ba897e54b03ee6_b345ef94.jpg",
+        "dirtTypeIds": [
+          "41"
+        ],
+        "surfaceIds": [
+          "117"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "179",
+        "name": "Effect VITA 202",
+        "line": "VITA",
+        "shortDescription": "Средство для мытья посуды, кухонной бытовой техники, а также для уборки на кухне.",
+        "fullDescription": "Предназначено для мытья посуды, кухонной бытовой техники, а также для уборки на кухне. Можно использовать в гостиницах, ресторанах, офисах, местах общественного питания, санаториях, детских и дошкольных учреждениях.",
+        "composition": "≥ 5 %, но",
+        "concentration": "Готовое к применению\nпри нанесении на губку;\n0,1 % для замачивания",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/901ab4709a9bb23ad3591c038af0847a_5136a358.jpg",
+        "detailImage": "/assets/images/c50370cc0addda9619da049e1d2a92d1_7931aa3d.jpg",
+        "dirtTypeIds": [
+          "133"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "172",
+        "name": "Effect VITA 204",
+        "line": "VITA",
+        "shortDescription": "Средство для ополаскивания столовой и кухонной посуды в посудомоечных машинах.",
+        "fullDescription": "Средство предназначено для ополаскивания столовой и кухонной\nпосуды в посудомоечных машинах. Не оставляет следов и разводов, придает блеск.",
+        "composition": "≥5%, но менее 15% НПАВ;",
+        "concentration": "0,05% — 0,1%",
+        "packaging": "5 л, 10 л",
+        "image": "/assets/images/92afac11b8a5a416778721d20835c41f_e790dd52.jpg",
+        "detailImage": "/assets/images/d34f4d5455095b26f0bd64d4911727a0_57489d1b.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "178",
+        "name": "Effect VITA 203",
+        "line": "VITA",
+        "shortDescription": "Концентрированное щелочное средство для мытья посуды в посудомоечных машинах.",
+        "fullDescription": "Концентрированное щелочное средство предназначено для мытья посуды в посудомоечных машинах промышленного типа. Подходит для мытья фарфоровой, стеклянной, пластмассовой, фаянсовой и стальной посуды.",
+        "composition": "≥ 15 %, но",
+        "concentration": "0,1%−0,5% (в зависимости\nот степени загрязнений)",
+        "packaging": "5 л",
+        "image": "/assets/images/71d313d96b9b6a1075b1ec446838318e_b4b6d79e.jpg",
+        "detailImage": "/assets/images/a8cb74d959b4fa57a2d33ba299b99da8_c14f27e7.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "391",
+        "name": "Effect SIGMA 601",
+        "line": "SIGMA",
+        "shortDescription": "Жидкое крем-мыло для рук.",
+        "fullDescription": "Крем-мыло предназначено для ежедневного ухода за кожей рук. Можно использовать для гостиниц, ресторанов, офисов, на объектах пищевой промышленности, предприятиях общественного питания и детских учреждениях.",
+        "composition": "Aqua, Sodium Laureth ether Sulphate, Urea, Alkylamidopropyl Betaine, Sodium Chloride,\nGlycerin, Decyl Glucoside, Coco Glucoside (and) Glyceryl Oleate, Styrene/Acrilates Copol-\nymer (and) Coco Glucoside, Diethanolamide, Polyqiaternium-7, Vitamin Complex, Mac-\nadamia Ternolia Nut Oil, Cocoyl Glutamate Triethanolamine, Limonene, Linalool, Benzyl\nAlcohol, Methylcloroisothiazolinone, Methylisothiazolinone, Disodium EDTA, Citric Acid.",
+        "concentration": "Готовое\nк применению",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/1ef286992b8f716c66705b52cbbffcda_a0c1fca5.jpg",
+        "detailImage": "/assets/images/a36086ad9d222e0834a59960e1f6aedb_4af043b6.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "392",
+        "name": "Effect SIGMA 602",
+        "line": "SIGMA",
+        "shortDescription": "Средство для мытья рук",
+        "fullDescription": "Мыло для рук устраняет кухонные запахи и запахи продуктов: рыбы, чеснока и лука. Входящие в состав компоненты заботятся о коже рук, сохраняют ее мягкой и увлажненной.",
+        "composition": "Aqua, Sodium Laureth ether Sulphate, Glycerin, Urea, Alkylamidopropyl Betaine, Sodium\nChloride, Diethanolamide, Decyl Glucoside, Limonene, Linalool, Methylcloroisothiazolinone,\nBenzyl Alcohol, Methylisothiazolinone, Disodium EDTA, Citric Acid, CI 19140, CI 42090.",
+        "concentration": "Готовое\nк применению",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/0c1f87604fcd99eea8099c408c7995a8_1363bc3d.jpg",
+        "detailImage": "/assets/images/7dcf5a5cc453b26e1ba6527d71b8504b_1ff8f0fa.jpg",
+        "dirtTypeIds": [
+          "133"
+        ],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "387",
+        "name": "Effect INTENSIVE 701",
+        "line": "INTENSIVE",
+        "shortDescription": "Средство для деликатной очистки поверхностей от высолов.",
+        "fullDescription": "Концентрированное средство для комплексной очистки различных поверхностей и объектов от природных, биологических и атмосферных загрязнений, а также отложений минерального происхождения.",
+        "composition": "≥5, но",
+        "concentration": "5%",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/4f05565db44234d64ea1cb954f07b997_edef227c.jpg",
+        "detailImage": "/assets/images/ba2642cbb1b3fb0f4ce9a1f1c48df18f_c34e5d3f.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [
+          "85",
+          "45",
+          "46",
+          "47",
+          "48",
+          "102",
+          "103",
+          "104",
+          "105"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "388",
+        "name": "Effect INTENSIVE 702",
+        "line": "INTENSIVE",
+        "shortDescription": "Средство для устранения и нейтра­лизации неприятных запахов.",
+        "fullDescription": "Устраняет неприятные запахи на кухне, в ванной комнате и туалете, а также местах для животных. Эффективно для уменьшения запахов табака и серы. Также можно использовать как освежитель тканей и обуви.",
+        "composition": "",
+        "concentration": "Готовое к применению",
+        "packaging": "5 л, 500 мл",
+        "image": "/assets/images/9941fcbd8310a150155bfa97999a0999_8dd1f7c8.jpg",
+        "detailImage": "/assets/images/2a3252ba817da4f7a22adf28e212ef54_3905a809.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [],
+        "phIds": []
+      },
+      {
+        "id": "389",
+        "name": "Effect INTENSIVE 703",
+        "line": "INTENSIVE",
+        "shortDescription": "Средство гидрофобизатор для защиты поверхностей от влаги.",
+        "fullDescription": "Концентрированное средство предназначено для защиты и гидрофобизации бытовых внутренних и наружных поверхностей. Препятствует проникновению влаги в стены, полы, отмостки, швы внутри и снаружи конструкции.",
+        "composition": "> 30 % силикат;",
+        "concentration": "30%",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/c6e3b048d88e67bb2979c9bdb4e4ba28_a90c2541.jpg",
+        "detailImage": "/assets/images/93ea2273760f8c99d80f3134e532be68_e09c3864.jpg",
+        "dirtTypeIds": [],
+        "surfaceIds": [
+          "44",
+          "80",
+          "82",
+          "85",
+          "45",
+          "46",
+          "103",
+          "104"
+        ],
+        "phIds": []
+      },
+      {
+        "id": "390",
+        "name": "Effect INTENSIVE 704",
+        "line": "INTENSIVE",
+        "shortDescription": "Очиститель для нержавеющей стали с антистатическим эффектом.",
+        "fullDescription": "Предназначено для очистки и ухода за поверхностями из нержавеющей стали. Используется для очистки поверхностей на кухне, в ванной комнате и других бытовых помещениях. Обладает антистатическим эффектом.",
+        "composition": "",
+        "concentration": "0,3 %−5 % — для\nежедневной уборки;\nдо 30% — для сложных\nзагрязнений и генераль-\nной уборки",
+        "packaging": "5 л, 1 л",
+        "image": "/assets/images/239237d230696e31373d8b3e496628a0_a25a0984.jpg",
+        "detailImage": "/assets/images/cd281c6b2ea8508c8052ec0a224a0c5c_8925052f.jpg",
+        "dirtTypeIds": [
+          "129"
+        ],
+        "surfaceIds": [
+          "80",
+          "45",
+          "46",
+          "47",
+          "106",
+          "116"
+        ],
+        "phIds": []
+      }
+    ]
+  },
+  "savings": {
+    "title": "узнайте, как сэкономить",
+    "subtitle": "Вся продукция разрабатывается совместно с Научно-исследовательским институтом бытовой химии «РОССА» и проходит множество испытаний на эффективность и безопасность. Мы постоянно работаем над расширением ассортимента и улучшаем рецептуры на основе отзывов клиентов. Средства поставляются в удобной таре или флаконах с дозирующей системой.",
+    "items": [
+      {
+        "id": "save-1",
+        "icon": "/assets/images/icon-save01_55a3d859.png",
+        "title": "",
+        "description": "Неточный контроль расхода средств"
+      },
+      {
+        "id": "save-2",
+        "icon": "/assets/images/icon-save02_b2ab5543.png",
+        "title": "",
+        "description": "Средства, предназначенные для легких бытовых загрязнений"
+      },
+      {
+        "id": "save-3",
+        "icon": "/assets/images/icon-save03_3e86a60c.jpg",
+        "title": "",
+        "description": "Возможность установки дозирующего оборудования;"
+      },
+      {
+        "id": "save-4",
+        "icon": "/assets/images/icon-save04_dd1a8d37.png",
+        "title": "",
+        "description": "Средства, предназначенные для сложных загрязнений для чистки в местах большого скопления людей"
+      }
+    ]
+  },
+  "dosing": {
+    "title": "системы дозации и смешивания",
+    "subtitle": "",
+    "mainImage": "/assets/images/dozation-system_4987407b.jpg",
+    "secondaryImage": "/assets/images/pic-mix-sys_b0f1f60c.jpg",
+    "items": [
+      {
+        "id": "mix-1",
+        "icon": "/assets/images/icon-mix06_5fa8d2a7.png",
+        "title": "Концентраты чистящих средств отличаются повышенной химической активностью.",
+        "description": "Использование автоматических систем дозации сводит к минимуму риск получения травм при работе с концентрированными составами."
+      },
+      {
+        "id": "mix-2",
+        "icon": "/assets/images/icon-mix01_d8a3fe0d.jpg",
+        "title": "",
+        "description": "По контракту вы можете получить в безвозмездную аренду системы дозации и смешивания. Мы проведем краткий инструктаж по использованию этого оборудования и научим ваш персонал подготавливать средства к работе."
+      },
+      {
+        "id": "mix-3",
+        "icon": "/assets/images/icon-mix02_0a351af2.jpg",
+        "title": "Система дозации «Aquamarine Plus»",
+        "description": ""
+      },
+      {
+        "id": "mix-4",
+        "icon": "/assets/images/icon-mix03_8ae6004a.jpg",
+        "title": "Система дозации «Aquamarine Plus»",
+        "description": ""
+      },
+      {
+        "id": "mix-5",
+        "icon": "/assets/images/icon-mix04_2dbf1705.jpg",
+        "title": "Очистительный фильтр «Aquaforce»",
+        "description": ""
+      },
+      {
+        "id": "mix-6",
+        "icon": "/assets/images/icon-mix05_4e8a9302.jpg",
+        "title": "предоставляется нашим партнером «Aqua Water Systems» Итальянская компания",
+        "description": "оборудование «Aqua Water Systems» - крупный европейский производитель фильтрационного и дозирующего оборудования"
+      }
+    ]
+  },
+  "training": {
+    "title": "Обучение ваших сотрудников",
+    "paragraphs": [
+      "Специалисты отдела обучения ТМ Effect проведут индивидуальный тренинг для персонала вашей компании. Занятия проводятся очно и в формате вебинаров.",
+      "В конце обучения вы получите технологические карты по уборке ваших локаций."
+    ],
+    "points": [],
+    "image": "/assets/images/pic-prof-edu-2_5c70e571.jpg",
+    "icon": "/assets/images/icon-edu01_11771d88.png"
+  },
+  "cases": {
+    "title": "Опыт сотрудничества",
+    "subtitle": "Наши партнеры делятся фотографиями успешно выполненных работ. Здесь нет постановочных или отредактированных фотографий, только быстрые снимки, снятые на камеру телефона во время работы.",
+    "items": [
+      {
+        "id": "165",
+        "title": "Следы удаленного скотча на напольной плитке.",
+        "place": "Торговый центр",
+        "surface": "напольное покрытие",
+        "products": "Delta 416",
+        "text": "Торговый центр «Мега-Химки» г. Москва. Проблема — застарелые следы удаленного скотча на напольной плитке.\nРешение — применили дегризер Delta 416. Раствор 5% на основе концентрата с легкостью справился с поставленной задачей. Экспозиция — 2 минуты.",
+        "image": "/assets/images/8fe9a9d9abe515fc8b093f954af141cd_bbb282f7.jpg"
+      },
+      {
+        "id": "166",
+        "title": "Удаление загрязнения на мягком напольном покрытии регупол",
+        "place": "Клуб единоборств",
+        "surface": "напольное покрытие регупол",
+        "products": "Delta 416",
+        "text": "Клуб единоборств «Сталь» г. Москва. Проблема — загрязнение на мягком напольном покрытии регупол. Производителем не рекомендовано чистить такое покрытие щелочными средствами. Но нейтральные средства не справлялись с загрязнением.\nРешение — использован дегризер Delta 416, раствор 3%, который быстро справился со своей задачей.",
+        "image": "/assets/images/0d69f0d3c36730a10337600dc6a8dc8c_6f048bd3.jpg"
+      },
+      {
+        "id": "167",
+        "title": "Удаление высолов на тротуарной плитке.",
+        "place": "жилой комплекс",
+        "surface": "тротуарная плитка",
+        "products": "Intensive 701",
+        "text": "Решение — 5% раствор Intensive 701. В составе использованы щадящие для данных поверхностей кислоты.\nВ отличие от соляной и ортофосфорной кислоты, используемой в большинстве продуктов конкурентов, Intensive 701 не разрушает цементное основание и межплиточные швы.",
+        "image": "/assets/images/eacad5c982fc32cf5c746ad18a63337d_61124d89.jpg"
+      },
+      {
+        "id": "404",
+        "title": "Удаление высолов и загрязнений на мраморе",
+        "place": "Торговый центр",
+        "surface": "мрамор",
+        "products": "Intensive 701",
+        "text": "Торговый центр в г. Таганрог. Проблема — высолы и послестроительные загрязнения на мраморе.\nРешение — было использовано средство для деликатной очистки поверхностей от высолов Intensive 701, раствор 10%. Экспозиция — 5 минут.",
+        "image": "/assets/images/705df17816bbbaf6766c711476899f31_785525e5.jpg"
+      },
+      {
+        "id": "406",
+        "title": "Удаление высолов на мраморной поверхности",
+        "place": "жилой комплекс",
+        "surface": "мрамор",
+        "products": "Intensive 701",
+        "text": "Жилой комплекс бизнес-класса г. Москва. Проблема — высолы на мраморной поверхности. На мраморе нельзя применять агрессивные кислоты, которые используют большинство производителей.\nРешение — было выбрано средство для очистки деликатных поверхностей Intensive 701, раствор 5%. Экспозиция — 5 минут.",
+        "image": "/assets/images/c4339351cc5f1545f795aed3a5388b91_5d4ecd61.jpg"
+      },
+      {
+        "id": "405",
+        "title": "Удаление загрязнений на бетонных наливных полах.",
+        "place": "Подземная парковка",
+        "surface": "бетонный пол",
+        "products": "Delta 406",
+        "text": "Подземная парковка бизнес центра «А»-класса г. Москва. Проблема — масло-жировые и атмосферные загрязнения на бетонных наливных полах.\nРешение — был применен 3% раствор Delta 406. Экспозиция – 5 минут.",
+        "image": "/assets/images/44fc4b8ae2e2f553eb727b4013ec48bb_c0a9bd03.jpg"
+      },
+      {
+        "id": "407",
+        "title": "Удаление известкового налета на столешнице из искусственного камня.",
+        "place": "торговый центр",
+        "surface": "столешница",
+        "products": "Alfa 102",
+        "text": "Торговый центр г. Таганрог. Проблема — известковый налет на столешнице из искусственного камня.\nРешение — применено санитарно-гигиеническое средство для удаления ржавчины Alfa 102.",
+        "image": "/assets/images/8146637dd600d19511abcf95a8f8e135_e103fdb6.jpg"
+      }
+    ]
+  },
+  "managers": {
+    "title": "Свяжитесь с нами",
+    "subtitle": "Для начала сотрудничества или заказа продукции ТМ Effect позвоните или оставьте запрос на сайте. Ваш запрос будет обработан в кратчайшие сроки.",
+    "items": [
+      {
+        "id": "161",
+        "name": "Михаил Кугувалов",
+        "role": "Руководитель проекта",
+        "region": "",
+        "phone": "+7 (906) 743-34-68",
+        "email": "Mkuguvalov@cxz.ru",
+        "photo": "/assets/images/e9be05907037f7b24a174406e0a8cebe_584a108c.jpg"
+      },
+      {
+        "id": "2872",
+        "name": "Тарыгин Олег",
+        "role": "Региональный менеджер по продукту",
+        "region": "Регион \"Москва\" и \"Северо-запад\"",
+        "phone": "+7 (967) 226-39-38",
+        "email": "otarygin@cxz.ru",
+        "photo": ""
+      },
+      {
+        "id": "964",
+        "name": "Алексеев Сергей",
+        "role": "Региональный менеджер по продукту",
+        "region": "Регион \"Москва\" и \"МО\"",
+        "phone": "+7 (926) 187-19-85",
+        "email": "salekseev@cxz.ru",
+        "photo": "/assets/images/b4721a9635f7c5003e74cebe003e940b_77351ea3.jpg"
+      },
+      {
+        "id": "1757",
+        "name": "Ковтун Роман",
+        "role": "Региональный менеджер по продукту",
+        "region": "Регион \"Юг\"",
+        "phone": "+7 (937) 900-00-03",
+        "email": "rkovtun@cxz.ru",
+        "photo": "/assets/images/373c3e9ed676630b911fcb17ed1626a8_e5a43593.jpg"
+      },
+      {
+        "id": "3232",
+        "name": "Рева Александр",
+        "role": "Региональный менеджер по продукту",
+        "region": "Регион \"Поволжье\"",
+        "phone": "+7 (927) 705-02-41",
+        "email": "areva@cxz.ru",
+        "photo": ""
+      },
+      {
+        "id": "2522",
+        "name": "Гужин Максим",
+        "role": "Региональный менеджер по продукту",
+        "region": "Регион \"Москва\" и \"МО\"",
+        "phone": "+7 (960) 338-69-68",
+        "email": "mguzhin@cxz.ru",
+        "photo": ""
+      },
+      {
+        "id": "3233",
+        "name": "Головков Евгений",
+        "role": "Региональный менеджер по продукту",
+        "region": "Регион \"Урал\" и \"Дальний Восток\"",
+        "phone": "8(916)751-53-68, 8(917)413-88-45",
+        "email": "egolovkov@cxz.ru",
+        "photo": "/assets/images/0f3dc35d77df8a9be25bff63ceb5afb7_3f7d9a17.jpg"
+      }
+    ]
+  },
+  "footer": {
+    "company": "АО «Ступинский химический завод»",
+    "brand": "ТМ Effect",
+    "phone": "+7 (495) 642-13-76",
+    "email": "info@cxz.ru",
+    "address": "142800, Московская область, г. Ступино, ул. Фрунзе, вл. 9/14",
+    "copyright": "© АО «Ступинский химический завод» — Профессиональная химия Effect",
+    "logo": "/assets/images/logo_8c5eb551.png"
+  }
+}
